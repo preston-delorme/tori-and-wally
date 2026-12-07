@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NWO Super Judo Camp | August 16–20, 2027 | Vermilion Bay, ON</title>
+
+  <!-- Google Fonts: Montserrat, Oswald & Inter for bold championship typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for Judo, Lake, Lodge & UI Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Montserrat', 'system-ui', 'sans-serif'],
+            condensed: ['Oswald', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            lake: {
+              950: '#041226',
+              900: '#071e3d',
+              800: '#0a3d62',
+              700: '#0e5a8a',
+              600: '#0088b2',
+              500: '#00a8cc',
+            },
+            pine: {
+              950: '#052018',
+              900: '#0b4635',
+              800: '#0b6e4f',
+              700: '#0f8a63',
+              600: '#10b981',
+            },
+            sunset: {
+              600: '#d97706',
+              500: '#f59e0b',
+              400: '#fbbf24',
+              300: '#fcd34d',
+            },
+            dojo: {
+              700: '#b91c1c',
+              600: '#dc2626',
+              500: '#ef4444',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Vibrant Tatami & Boreal Pattern Background */
+    body {
+      background-color: #f3f7fb;
+      background-image:
+        radial-gradient(at 0% 0%, rgba(0, 168, 204, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 15%, rgba(245, 158, 11, 0.10) 0px, transparent 45%),
+        radial-gradient(at 85% 60%, rgba(16, 185, 129, 0.10) 0px, transparent 50%),
+        linear-gradient(90deg, rgba(10, 61, 98, 0.025) 1px, transparent 1px),
+        linear-gradient(rgba(10, 61, 98, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    }
+
+    /* Bold Golden-Hour Sunset Over Indian Lake Hero Gradient */
+    .hero-vibrant-bg {
+      background: linear-gradient(135deg, #041226 0%, #0a3d62 36%, #0b6e4f 68%, #b45309 100%);
+    }
+
+    /* Animated Shimmer Accent */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Belt Color Strip */
+    .belt-rainbow-bar {
+      background: linear-gradient(90deg,
+        #facc15 0%, #facc15 16.6%,
+        #f97316 16.6%, #f97316 33.3%,
+        #16a34a 33.3%, #16a34a 50%,
+        #2563eb 50%, #2563eb 66.6%,
+        #78350f 66.6%, #78350f 83.3%,
+        #0f172a 83.3%, #0f172a 100%
+      );
+    }
+
+    /* Print Styles for Technical Package */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #technical-package-print-area,
+      #technical-package-print-area * {
+        visibility: visible;
+      }
+      #technical-package-print-area {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: white !important;
+        box-shadow: none !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-sunset-500 selection:text-lake-950">
+
+  <!-- Toast Notification Banner (Replaces browser alert()) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-3 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- TOP JUDO BELT RANK COLOR STRIPE -->
+  <div class="h-1.5 w-full belt-rainbow-bar"></div>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="sticky top-0 z-40 bg-lake-950/95 backdrop-blur-md text-white border-b border-lake-500/30 shadow-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sunset-400 via-sunset-500 to-dojo-600 flex items-center justify-center shadow-lg shadow-sunset-500/30 border border-white/30 group-hover:scale-105 transition-transform">
+            <!-- Custom Judo & Lake Wave Crest SVG -->
+            <svg class="w-7 h-7 text-lake-950" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="14" stroke="currentColor" stroke-width="2.6"/>
+              <path d="M11 11L25 25M25 11L11 25" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M7 25C10.5 22.5 14 27.5 18 25C22 22.5 25.5 27.5 29 25" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-black text-base sm:text-lg tracking-wide text-white block leading-tight" data-camp="campTitle">NWO SUPER JUDO CAMP</span>
+            <span class="text-[11px] sm:text-xs text-sunset-300 font-semibold block">Indian Lake Lodge • Vermilion Bay, ON</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold">
+          <a href="#guest-senseis" class="text-slate-200 hover:text-sunset-300 transition-colors py-2">Special Guest & Senseis</a>
+          <a href="#accommodations" class="text-slate-200 hover:text-sunset-300 transition-colors py-2">Cabins & Meals</a>
+          <a href="#photo-gallery" class="text-slate-200 hover:text-sunset-300 transition-colors py-2 flex items-center gap-1.5">
+            <i class="fa-solid fa-camera text-lake-500"></i> Photos
+          </a>
+          <a href="#technical-package" class="text-slate-200 hover:text-sunset-300 transition-colors py-2">Tech Package</a>
+          <a href="#roster-section" class="text-slate-200 hover:text-sunset-300 transition-colors py-2 flex items-center gap-1.5">
+            <span>Roster</span>
+            <span id="nav-roster-badge" class="bg-gradient-to-r from-lake-600 to-pine-600 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full shadow">0</span>
+          </a>
+          <button type="button" id="open-director-editor-btn" class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-sunset-300 border border-sunset-400/40 text-xs font-bold px-3.5 py-2 rounded-xl transition-all">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Edit / Upload</span>
+          </button>
+          <a href="#register" class="bg-gradient-to-r from-sunset-500 via-amber-500 to-dojo-600 hover:from-sunset-400 hover:to-dojo-500 text-white font-extrabold px-5 py-2.5 rounded-xl shadow-lg shadow-sunset-500/30 transition-all hover:-translate-y-0.5">
+            Register (<span data-camp="feeShort">$300</span>)
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <button type="button" id="mobile-quick-edit-btn" class="p-2.5 rounded-xl bg-white/10 text-sunset-300 border border-white/15" aria-label="Edit Camp Info & Photos">
+            <i class="fa-solid fa-sliders"></i>
+          </button>
+          <button id="mobile-menu-btn" type="button" class="p-2.5 rounded-xl bg-lake-800 text-white hover:bg-lake-700 focus:outline-none" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-lake-900 border-t border-lake-700 px-4 pt-3 pb-5 space-y-2 shadow-2xl">
+      <a href="#guest-senseis" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-100 hover:bg-lake-800 font-semibold">Special Guest & Senseis</a>
+      <a href="#accommodations" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-100 hover:bg-lake-800 font-semibold">Cabins, Meals & Pricing</a>
+      <a href="#photo-gallery" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-100 hover:bg-lake-800 font-semibold">Camp Photos (Upload & Download)</a>
+      <a href="#technical-package" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-slate-100 hover:bg-lake-800 font-semibold">Technical Package & Directions</a>
+      <a href="#roster-section" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-xl text-slate-100 hover:bg-lake-800 font-semibold">
+        <span>Camp Roster</span>
+        <span id="mobile-roster-badge" class="bg-lake-600 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-full">0</span>
+      </a>
+      <button type="button" id="mobile-open-director-editor-btn" class="w-full text-left flex items-center gap-2 px-3 py-2.5 rounded-xl text-sunset-300 hover:bg-lake-800 font-semibold">
+        <i class="fa-solid fa-sliders"></i>
+        <span>Director Edit Mode (Dates, Guest & Photos)</span>
+      </button>
+      <div class="pt-2">
+        <a href="#register" class="mobile-nav-link block text-center w-full bg-gradient-to-r from-sunset-500 to-dojo-600 text-white font-extrabold px-4 py-3.5 rounded-xl shadow-lg">
+          Register for Camp (<span data-camp="feeShort">$300</span> Flat Rate)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIBRANT HERO SECTION WITH CUSTOM PHOTO BACKGROUND OR GOLDEN-HOUR LAKE & JUDOKAS PANORAMA -->
+  <section id="hero-section" class="relative hero-vibrant-bg text-white overflow-hidden">
+    <!-- Optional User-Uploaded Custom Hero Background Photo Layer -->
+    <div id="custom-hero-bg-layer" class="hidden absolute inset-0 bg-cover bg-center bg-no-repeat transition-all duration-500"></div>
+    <!-- Rich Color Gradient Overlay for Photo Legibility -->
+    <div id="custom-hero-bg-overlay" class="hidden absolute inset-0 bg-gradient-to-r from-lake-950/90 via-lake-900/75 to-pine-950/65"></div>
+
+    <!-- Default Vibrant Multi-Layered Indian Lake Golden Sunset & Judoka Action Illustration -->
+    <div id="default-hero-artwork" class="absolute inset-0 pointer-events-none overflow-hidden">
+      <!-- Glowing Sunset & Boreal Light Orbs -->
+      <div class="absolute -top-20 right-[12%] w-[460px] h-[460px] bg-sunset-400/25 rounded-full blur-3xl"></div>
+      <div class="absolute top-1/3 left-[5%] w-96 h-96 bg-lake-500/25 rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 right-1/3 w-96 h-96 bg-pine-600/25 rounded-full blur-3xl"></div>
+
+      <!-- High-Color Scenic SVG: Golden Sunset Over Indian Lake, Pine Islands, Dock & Judokas Throwing -->
+      <svg class="absolute inset-0 w-full h-full object-cover" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1440 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sunsetSky" x1="720" y1="0" x2="720" y2="340" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#041226" stop-opacity="0.85"/>
+            <stop offset="50%" stop-color="#0a3d62" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45"/>
+          </linearGradient>
+          <radialGradient id="settingSun" cx="0.78" cy="0.38" r="0.35">
+            <stop offset="0%" stop-color="#fef08a" stop-opacity="0.85"/>
+            <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.45"/>
+            <stop offset="75%" stop-color="#dc2626" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#0a3d62" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="indianLakeGrad" x1="720" y1="320" x2="720" y2="650" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#00a8cc" stop-opacity="0.55"/>
+            <stop offset="40%" stop-color="#0a3d62" stop-opacity="0.82"/>
+            <stop offset="100%" stop-color="#041226" stop-opacity="0.96"/>
+          </linearGradient>
+          <linearGradient id="whiteGi" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+            <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.78"/>
+          </linearGradient>
+          <linearGradient id="blueGi" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.88"/>
+            <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.78"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Sky & Golden Hour Sun -->
+        <rect width="1440" height="340" fill="url(#sunsetSky)"/>
+        <rect width="1440" height="420" fill="url(#settingSun)"/>
+        <circle cx="1125" cy="245" r="54" fill="#fef08a" fill-opacity="0.65"/>
+
+        <!-- Distant Canadian Shield Granite Ridges -->
+        <path d="M0 325C150 280 310 302 480 272C650 242 840 288 1030 264C1210 240 1340 270 1440 285V350H0V325Z" fill="#062920" fill-opacity="0.85"/>
+
+        <!-- Lush Emerald & Deep Pine Forest Silhouette -->
+        <g fill="#052e22">
+          <path d="M20 322L42 245L64 322H20ZM55 322L82 222L109 322H55ZM98 322L120 255L142 322H98ZM138 322L166 232L194 322H138ZM188 320L210 262L232 320H188Z"/>
+          <path d="M390 295L412 232L434 295H390ZM428 295L454 215L480 295H428ZM472 295L494 244L516 295H472Z"/>
+          <path d="M930 292L956 216L982 292H930ZM974 292L998 234L1022 292H974ZM1015 292L1044 208L1073 292H1015ZM1255 305L1282 225L1309 305H1255ZM1300 305L1330 205L1360 305H1300ZM1350 305L1376 235L1402 305H1350ZM1392 305L1420 218L1448 305H1392Z"/>
+        </g>
+
+        <!-- Indian Lake Turquoise & Sapphire Water -->
+        <rect x="0" y="318" width="1440" height="332" fill="url(#indianLakeGrad)"/>
+
+        <!-- Golden Sun Shimmer on the Water -->
+        <g stroke="#fde047" stroke-linecap="round">
+          <path d="M1065 338H1185" stroke-opacity="0.55" stroke-width="3.5"/>
+          <path d="M1040 356H1210" stroke-opacity="0.45" stroke-width="3"/>
+          <path d="M1075 376H1175" stroke-opacity="0.35" stroke-width="2.5"/>
+          <path d="M1095 396H1155" stroke-opacity="0.25" stroke-width="2"/>
+        </g>
+
+        <!-- Turquoise Lake Ripples -->
+        <g stroke="#38bdf8" stroke-linecap="round">
+          <path d="M110 365Q220 355 330 365T550 365" stroke-opacity="0.26" stroke-width="2"/>
+          <path d="M610 412Q730 400 850 412T1090 412" stroke-opacity="0.24" stroke-width="2"/>
+          <path d="M160 465Q310 452 460 465T760 465" stroke-opacity="0.22" stroke-width="2"/>
+        </g>
+
+        <!-- Cedar Lodge Dock on Left Shoreline -->
+        <g fill="#451a03" fill-opacity="0.75">
+          <path d="M0 382H250L272 400H0V382Z"/>
+          <rect x="42" y="400" width="12" height="42"/>
+          <rect x="122" y="400" width="12" height="42"/>
+          <rect x="202" y="400" width="12" height="42"/>
+        </g>
+
+        <!-- LAKESIDE TATAMI MAT & TWO JUDOKAS IN HIGH-CONTRAST WHITE & BLUE JUDOGIS -->
+        <g transform="translate(815, 195) scale(1.12)">
+          <!-- Championship Red & Yellow Tatami Mat Platform -->
+          <ellipse cx="240" cy="295" rx="235" ry="28" fill="#dc2626" fill-opacity="0.42" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="2.5"/>
+          <ellipse cx="240" cy="295" rx="185" ry="18" fill="#facc15" fill-opacity="0.25"/>
+
+          <!-- TORI (White Judogi with Black Belt executing Seoi-Nage / Uchi-Mata) -->
+          <g stroke="#041226" stroke-width="2" stroke-linejoin="round">
+            <circle cx="212" cy="86" r="21" fill="url(#whiteGi)"/>
+            <path d="M182 116C198 108 228 108 244 120L265 168L236 182L222 152L218 200L176 198L172 152L144 172L132 152L182 116Z" fill="url(#whiteGi)"/>
+            <!-- Black Belt (Obi) -->
+            <rect x="174" y="188" width="46" height="11" rx="2" fill="#090d16"/>
+            <path d="M194 198L180 226M202 198L216 224" stroke="#090d16" stroke-width="5" stroke-linecap="round"/>
+            <!-- Judogi Pants -->
+            <path d="M178 200L150 284H174L198 220L228 284H252L218 200H178Z" fill="url(#whiteGi)"/>
+          </g>
+
+          <!-- UKE (Vibrant Blue Competition Judogi Airborne in Clean Throw Arc) -->
+          <g stroke="#041226" stroke-width="2" stroke-linejoin="round">
+            <circle cx="120" cy="112" r="19" fill="url(#blueGi)"/>
+            <path d="M136 122C168 100 214 76 260 62L270 82L224 104L256 128L240 146L198 118L154 142L136 122Z" fill="url(#blueGi)"/>
+            <!-- Uke Belt -->
+            <path d="M206 84L220 104" stroke="#090d16" stroke-width="6.5"/>
+            <!-- Uke Legs Sweeping High -->
+            <path d="M256 64L328 30L338 50L274 82L342 88L338 108L260 96L256 64Z" fill="url(#blueGi)"/>
+          </g>
+
+          <!-- Golden Energy Motion Arcs -->
+          <path d="M346 38C374 66 382 110 362 146" stroke="#fbbf24" stroke-opacity="0.7" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+          <path d="M112 80C130 50 166 34 204 36" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+        </g>
+
+        <!-- Foreground Pine Trees Framing Left & Right -->
+        <path d="M-12 560L28 405L68 560H-12ZM36 560L80 370L124 560H36ZM1355 560L1398 385L1442 560H1355Z" fill="#041f17"/>
+
+        <!-- Crisp Wave Transition into Body -->
+        <path d="M0 562C240 588 480 536 720 562C960 588 1200 536 1440 562V650H0V562Z" fill="#f3f7fb"/>
+      </svg>
+    </div>
+
+    <!-- Quick Hero Photo Control Pill (Top-Right of Hero for Instant Upload/Download) -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 flex justify-end">
+      <div class="inline-flex flex-wrap items-center gap-2 bg-lake-950/75 backdrop-blur-md border border-white/20 rounded-full px-3.5 py-1.5 text-xs shadow-lg">
+        <span class="text-sky-200 font-semibold hidden sm:inline"><i class="fa-solid fa-image text-sunset-400 mr-1"></i>Hero Backdrop:</span>
+        <label for="quick-hero-upload" class="cursor-pointer bg-lake-600 hover:bg-lake-500 text-white font-bold px-3 py-1 rounded-full transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-upload"></i>
+          <span>Upload Photo</span>
+        </label>
+        <input type="file" id="quick-hero-upload" accept="image/*" class="hidden" />
+        <button type="button" id="download-hero-bg-btn" class="hidden bg-pine-700 hover:bg-pine-600 text-white font-bold px-3 py-1 rounded-full transition-colors inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-download"></i>
+          <span>Download Photo</span>
+        </button>
+        <button type="button" id="reset-hero-bg-btn" class="hidden bg-white/15 hover:bg-white/25 text-slate-200 font-semibold px-2.5 py-1 rounded-full transition-colors">
+          Reset Art
+        </button>
+      </div>
+    </div>
+
+    <!-- Hero Content Container -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-28 sm:pt-10 sm:pb-36 lg:pt-12 lg:pb-40">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Main Hero Copy -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2.5 bg-gradient-to-r from-lake-950/85 to-pine-950/85 backdrop-blur-md border border-sunset-400/50 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold text-sunset-300 shadow-lg">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+            <span>Northwestern Ontario Premier Judo Camp • <span class="text-white underline decoration-sunset-400" data-camp="minRankShort">Yellow Belt</span> Minimum</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.08] drop-shadow-[0_4px_20px_rgba(0,0,0,0.5)]">
+            <span class="bg-clip-text text-transparent bg-gradient-to-r from-white via-sky-100 to-sunset-300" data-camp="campTitle">
+              NWO Super Judo Camp
+            </span>
+          </h1>
+
+          <p class="text-base sm:text-lg lg:text-xl text-slate-100 max-w-2xl leading-relaxed font-medium drop-shadow">
+            Five action-packed days of high-energy judo training, lakeside adventure, and northern cabin hospitality at <strong class="text-sunset-300">Indian Lake Lodge</strong> in Vermilion Bay, Ontario. Open to judoka holding a <strong class="text-emerald-300" data-camp="minRankFull">Yellow Belt (5th Kyu) minimum</strong>.
+          </p>
+
+          <!-- Colorful Key Camp Highlights Cards -->
+          <div class="grid sm:grid-cols-3 gap-3.5 pt-2">
+            <div class="bg-gradient-to-br from-lake-900/90 to-lake-950/90 border-2 border-lake-500/60 rounded-2xl p-4 backdrop-blur-md shadow-xl">
+              <div class="text-sky-300 text-xs font-extrabold uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                <i class="fa-regular fa-calendar-check text-sunset-400"></i> Camp Dates
+              </div>
+              <div class="font-display font-extrabold text-white text-base sm:text-lg" data-camp="campDates">Aug 16 – 20, 2027</div>
+              <div class="text-xs text-emerald-300 font-semibold mt-0.5">Early arrival: <span data-camp="earlyArrivalDate">Aug 15, 2027</span></div>
+            </div>
+
+            <div class="bg-gradient-to-br from-pine-900/90 to-lake-950/90 border-2 border-pine-600/60 rounded-2xl p-4 backdrop-blur-md shadow-xl">
+              <div class="text-emerald-300 text-xs font-extrabold uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot text-sunset-400"></i> Location
+              </div>
+              <div class="font-display font-extrabold text-white text-base sm:text-lg">Indian Lake Lodge</div>
+              <div class="text-xs text-slate-200 mt-0.5">72 Indian Lake Camp Rd, Vermilion Bay</div>
+            </div>
+
+            <div class="bg-gradient-to-br from-amber-900/90 to-dojo-700/90 border-2 border-sunset-400/80 rounded-2xl p-4 backdrop-blur-md shadow-xl">
+              <div class="text-sunset-300 text-xs font-extrabold uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                <i class="fa-solid fa-tag text-white"></i> All-Inclusive Fee
+              </div>
+              <div class="font-display font-black text-white text-2xl"><span data-camp="feeShort">$300</span> <span class="text-xs font-bold text-sunset-200">CAD</span></div>
+              <div class="text-xs text-sunset-200 font-semibold mt-0.5">No early bird fees • Flat rate</div>
+            </div>
+          </div>
+
+          <!-- High-Contrast CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-3">
+            <a href="#register" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-sunset-500 via-amber-500 to-dojo-600 hover:from-sunset-400 hover:to-dojo-500 text-white font-extrabold px-8 py-4 rounded-2xl shadow-2xl shadow-sunset-500/30 transition-all hover:-translate-y-0.5 text-base border border-white/25">
+              <i class="fa-solid fa-user-plus"></i>
+              <span>Register Now</span>
+            </a>
+            <a href="#technical-package" class="inline-flex items-center justify-center gap-2 bg-lake-950/80 hover:bg-lake-900 text-white border-2 border-sky-400/50 font-bold px-6 py-4 rounded-2xl backdrop-blur-md transition-all text-base shadow-lg">
+              <i class="fa-solid fa-file-lines text-sky-300"></i>
+              <span>Tech Package & Directions</span>
+            </a>
+            <a href="#photo-gallery" class="inline-flex items-center justify-center gap-2 bg-pine-800/80 hover:bg-pine-700 text-white border border-emerald-400/40 font-bold px-5 py-4 rounded-2xl backdrop-blur-md transition-all text-sm sm:text-base shadow-lg">
+              <i class="fa-solid fa-camera text-emerald-300"></i>
+              <span>Camp Photos</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Special Guest Spotlight Card in Hero (Supports Custom Guest Portrait Photo!) -->
+        <div class="lg:col-span-4 animate-float-slow">
+          <div class="bg-gradient-to-b from-lake-900/90 to-lake-950/95 backdrop-blur-xl border-2 border-sunset-400/60 rounded-3xl p-6 sm:p-7 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-gradient-to-r from-dojo-600 to-sunset-500 text-white text-[11px] font-black uppercase tracking-widest px-4 py-1.5 rounded-bl-2xl shadow">
+              Special Guest
+            </div>
+
+            <div class="flex items-center gap-4 mb-4 mt-1">
+              <!-- Guest Portrait (Displays Uploaded Photo or Stylized Japan 3rd Dan Crest) -->
+              <div id="hero-guest-photo-wrap" class="relative w-20 h-20 rounded-2xl overflow-hidden shadow-lg border-2 border-sunset-400 shrink-0 bg-gradient-to-br from-white via-slate-100 to-sky-100 flex flex-col items-center justify-center text-lake-950">
+                <img id="hero-guest-img" src="" alt="Special Guest Sensei" class="hidden w-full h-full object-cover" />
+                <div id="hero-guest-crest" class="flex flex-col items-center justify-center">
+                  <span class="text-[10px] font-black uppercase tracking-tighter text-dojo-600 text-center px-1 leading-tight" data-camp="guestOriginBadge">JAPAN</span>
+                  <span class="font-display font-black text-xl leading-none my-0.5 text-lake-950">柔道</span>
+                  <span class="text-[10px] font-extrabold bg-lake-950 text-sunset-300 px-2 py-0.5 rounded" data-camp="guestRankShort">3rd Dan</span>
+                </div>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-wider text-sunset-300 font-extrabold">Featured Clinician</p>
+                <h2 class="font-display text-2xl font-black text-white leading-tight" data-camp="guestName">Ryuuki Ookubo</h2>
+                <p class="text-sm text-sky-200 font-semibold" data-camp="guestSubtitle">3rd Dan • Direct from Japan</p>
+              </div>
+            </div>
+
+            <p class="text-sm text-slate-200 leading-relaxed mb-5" data-camp="guestHeroSummary">
+              Train directly under Sensei Ryuuki Ookubo from Japan, alongside 10+ regional Senseis bringing diverse competitive and technical judo expertise to the tatami.
+            </p>
+
+            <div class="border-t border-white/15 pt-4 flex items-center justify-between text-xs font-bold">
+              <span class="text-emerald-300"><i class="fa-solid fa-users mr-1.5"></i><span data-camp="senseiCount">10+ Senseis</span> Attending</span>
+              <span class="text-sunset-300"><i class="fa-solid fa-water mr-1.5"></i>Indian Lake, ON</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIAL GUEST & COACHING STAFF SECTION -->
+  <section id="guest-senseis" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <span class="inline-block bg-dojo-600/10 text-dojo-700 border border-dojo-600/20 font-extrabold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full">
+        World-Class Instruction
+      </span>
+      <h2 class="font-display text-3xl sm:text-4xl font-black text-lake-950 mt-3">Special Guest & Coaching Roster</h2>
+      <p class="text-slate-600 mt-3 text-base sm:text-lg">
+        Experience authentic Japanese judo fundamentals paired with dedicated mentorship from experienced Senseis across Northwestern Ontario and beyond.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- Special Guest Card -->
+      <div class="bg-white rounded-3xl p-7 sm:p-8 shadow-xl shadow-lake-900/5 border-2 border-dojo-600/25 flex flex-col justify-between relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-bl from-red-500/10 via-amber-500/10 to-transparent rounded-bl-full pointer-events-none"></div>
+        <div class="relative z-10">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <span class="inline-flex items-center gap-2 bg-gradient-to-r from-dojo-600 to-red-700 text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-sm">
+              <i class="fa-solid fa-torii-gate"></i> <span data-camp="guestOriginTag">Featured Guest from Japan</span>
+            </span>
+            <span class="bg-lake-950 text-sunset-300 text-xs font-extrabold px-3.5 py-1.5 rounded-xl border border-sunset-400/30" data-camp="guestRankFull">Sandan (3rd Dan)</span>
+          </div>
+
+          <div class="flex items-center gap-4 mb-4">
+            <img id="section-guest-img" src="" alt="Special Guest Portrait" class="hidden w-20 h-20 rounded-2xl object-cover border-2 border-dojo-600 shadow-md shrink-0" />
+            <div>
+              <h3 class="font-display text-2xl sm:text-3xl font-black text-lake-950">Sensei <span data-camp="guestName">Ryuuki Ookubo</span></h3>
+              <p class="text-dojo-600 font-bold text-sm mt-0.5" data-camp="guestRoleLine">3rd Dan Black Belt • Japan</p>
+            </div>
+          </div>
+
+          <p class="text-slate-600 mt-3 leading-relaxed" data-camp="guestBio">
+            We are honored to welcome Sensei Ryuuki Ookubo from Japan as our featured guest clinician for the NWO Super Judo Camp. Campers will benefit from hands-on technical clinics focusing on crisp kuzushi (off-balancing), gripping strategies, dynamic tachi-waza entries, and high-percentage ne-waza transitions.
+          </p>
+        </div>
+
+        <div class="relative z-10 mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-sm">
+          <div class="flex items-center gap-4">
+            <span class="flex items-center gap-2 text-slate-700 font-semibold">
+              <i class="fa-solid fa-check-circle text-pine-600"></i> Daily Clinics
+            </span>
+            <span class="flex items-center gap-2 text-slate-700 font-semibold">
+              <i class="fa-solid fa-check-circle text-pine-600"></i> Randori & Q&A
+            </span>
+          </div>
+          <label for="guest-photo-upload-inline" class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-bold text-lake-700 hover:text-lake-900 bg-lake-50 hover:bg-lake-100 px-3 py-1.5 rounded-lg border border-lake-200 transition-colors">
+            <i class="fa-solid fa-camera"></i>
+            <span>Upload Guest Photo</span>
+          </label>
+          <input type="file" id="guest-photo-upload-inline" accept="image/*" class="hidden" />
+        </div>
+      </div>
+
+      <!-- 10+ Senseis Card -->
+      <div class="bg-gradient-to-br from-lake-900 via-lake-800 to-pine-900 text-white rounded-3xl p-7 sm:p-8 shadow-xl flex flex-col justify-between border-2 border-lake-500/40 relative overflow-hidden">
+        <div class="absolute -bottom-12 -right-12 w-48 h-48 bg-emerald-400/15 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="relative z-10">
+          <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-extrabold px-3.5 py-1.5 rounded-full mb-5">
+            <i class="fa-solid fa-chalkboard-user"></i> High Coach-to-Camper Ratio
+          </div>
+          <h3 class="font-display text-2xl sm:text-3xl font-black text-white"><span data-camp="senseiCount">10+ Senseis</span> Attending</h3>
+          <p class="text-sunset-300 font-bold text-sm mt-1">Dedicated Mat Instruction & Mentorship</p>
+          <p class="text-slate-100 mt-4 leading-relaxed">
+            In addition to our special guest clinician, more than 10 experienced Senseis will be on the mats throughout the entire camp. Whether you are a newly promoted yellow belt attending your first summer camp or a seasoned black belt preparing for competition, you will receive personalized feedback tailored to your rank and goals.
+          </p>
+        </div>
+        <div class="relative z-10 mt-6 pt-5 border-t border-white/15 grid sm:grid-cols-2 gap-3 text-sm text-sky-100 font-semibold">
+          <div class="flex items-center gap-2.5">
+            <i class="fa-solid fa-award text-sunset-400"></i>
+            <span data-camp="minRankFull">Yellow Belt (5th Kyu) Minimum</span>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <i class="fa-solid fa-shield-heart text-emerald-400"></i>
+            <span>Safe, Supportive Training</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL-INCLUSIVE ACCOMMODATIONS & MEALS SECTION -->
+  <section id="accommodations" class="py-16 sm:py-20 bg-gradient-to-b from-white via-sky-50/60 to-white border-y border-lake-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+        <div>
+          <span class="inline-block bg-pine-600/10 text-pine-800 border border-pine-600/20 font-extrabold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full">
+            Indian Lake Lodge Hospitality
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-black text-lake-950 mt-3">Everything Included for <span class="text-lake-700" data-camp="feeShort">$300</span></h2>
+          <p class="text-slate-600 mt-2 max-w-2xl text-base sm:text-lg">
+            One simple flat rate of <strong class="text-lake-900" data-camp="feeFull">$300 CAD</strong> with <strong class="text-dojo-600">no early bird fees</strong>. Focus 100% on your judo while we take care of your meals, hydration, and lakeside cabin stay.
+          </p>
+        </div>
+        <div class="bg-gradient-to-r from-sunset-500 to-dojo-600 text-white rounded-2xl px-6 py-4 shadow-lg shrink-0">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-sunset-100">Simple Flat Pricing</div>
+          <div class="text-2xl font-display font-black"><span data-camp="feeShort">$300</span> Total <span class="text-sm font-semibold text-white/90">• No Early Bird Fees</span></div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Feature 1: 3 Meals a Day -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-sunset-400/40 shadow-lg hover:-translate-y-1 transition-all">
+          <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-gradient-to-br from-sunset-400 to-dojo-600 text-white flex items-center justify-center text-xl mb-4 shadow-md">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <h3 class="font-display font-extrabold text-lg text-lake-950">3 Hearty Meals Daily</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Full breakfast, lunch, and supper served daily to keep judoka fueled and energized through every morning, afternoon, and evening session.
+          </p>
+        </div>
+
+        <!-- Feature 2: 24/7 Water, Fruit & Snacks -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-pine-600/35 shadow-lg hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-pine-600 to-pine-800 text-white flex items-center justify-center text-xl mb-4 shadow-md">
+            <i class="fa-solid fa-apple-whole"></i>
+          </div>
+          <h3 class="font-display font-extrabold text-lg text-lake-950">24/7 Water, Fruit & Snacks</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Fresh fruit, healthy snacks, and cold drinking water are provided <strong>at all times</strong> between workouts so campers stay hydrated and recovered.
+          </p>
+        </div>
+
+        <!-- Feature 3: Private Cabin Shower & Screened-In Porch -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-lake-500/35 shadow-lg hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-lake-500 to-lake-800 text-white flex items-center justify-center text-xl mb-4 shadow-md">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3 class="font-display font-extrabold text-lg text-lake-950">Lakeside Cabin Lodgings</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Stay right on Indian Lake. <strong>Every cabin includes at least one shower</strong> for post-training cleanups plus a relaxing <strong>screened-in porch</strong>.
+          </p>
+        </div>
+
+        <!-- Feature 4: Bedding Supplied & Early Arrival -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-indigo-400/35 shadow-lg hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-lake-800 text-white flex items-center justify-center text-xl mb-4 shadow-md">
+            <i class="fa-solid fa-bed"></i>
+          </div>
+          <h3 class="font-display font-extrabold text-lg text-lake-950">Bedding Supplied</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Travel light—<strong>all bedding is supplied</strong> in your cabin! Campers may also arrive early on <strong class="text-lake-800" data-camp="earlyArrivalDate">August 15, 2027</strong> before training begins <span data-camp="campStartDate">August 16</span>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE CAMP PHOTO GALLERY (UPLOAD & DOWNLOAD PICTURES!) -->
+  <section id="photo-gallery" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-gradient-to-br from-lake-950 via-lake-900 to-pine-950 rounded-3xl p-6 sm:p-10 text-white shadow-2xl border-2 border-lake-500/40">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 border-b border-white/15 pb-6">
+        <div>
+          <span class="inline-flex items-center gap-2 bg-sunset-500/20 text-sunset-300 border border-sunset-400/40 text-xs font-extrabold uppercase tracking-widest px-3.5 py-1 rounded-full">
+            <i class="fa-solid fa-images"></i> Photo Hub • Upload & Download
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-black text-white mt-2">Camp Photos & Lake Scenery</h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-1 max-w-2xl">
+            Upload your own judo action shots, Indian Lake sunsets, and cabin photos to showcase on the website—or click <strong>Download</strong> on any picture to save it to your device.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <label for="gallery-photo-upload" class="cursor-pointer inline-flex items-center gap-2 bg-gradient-to-r from-sunset-500 to-dojo-600 hover:from-sunset-400 hover:to-dojo-500 text-white font-extrabold px-5 py-3.5 rounded-2xl shadow-lg transition-all hover:-translate-y-0.5 text-sm">
+            <i class="fa-solid fa-cloud-arrow-up text-base"></i>
+            <span>Upload Pictures</span>
+          </label>
+          <input type="file" id="gallery-photo-upload" accept="image/*" multiple class="hidden" />
+
+          <button type="button" id="download-all-photos-btn" class="inline-flex items-center gap-2 bg-pine-700 hover:bg-pine-600 text-white border border-emerald-400/40 font-bold px-4 py-3.5 rounded-2xl transition-colors text-sm">
+            <i class="fa-solid fa-download"></i>
+            <span>Download All</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid (Includes Built-in High-Color Illustrated Cards + User Uploaded Photos) -->
+      <div id="photo-gallery-grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL PACKAGE & DIRECTIONS SECTION -->
+  <section id="technical-package" class="py-10 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div id="technical-package-print-area" class="bg-white rounded-3xl shadow-xl border-2 border-lake-500/25 overflow-hidden">
+      <!-- Header Banner -->
+      <div class="bg-gradient-to-r from-lake-950 via-lake-800 to-pine-900 text-white px-6 py-8 sm:px-10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <span class="text-sunset-300 font-extrabold text-xs uppercase tracking-widest">Official Camp Guide</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-black mt-1">Technical Package & Directions</h2>
+          <p class="text-sky-100 text-sm mt-1"><span data-camp="campTitle">NWO Super Judo Camp</span> • <span data-camp="campDates">August 16–20, 2027</span> (Arrival <span data-camp="earlyArrivalDate">Aug 15</span>) • Vermilion Bay, ON</p>
+        </div>
+        <button onclick="window.print()" class="no-print inline-flex items-center justify-center gap-2 bg-sunset-500 hover:bg-sunset-400 text-lake-950 font-extrabold px-5 py-3 rounded-xl transition-colors text-sm shrink-0 shadow-lg">
+          <i class="fa-solid fa-print"></i>
+          <span>Print / Save PDF Package</span>
+        </button>
+      </div>
+
+      <!-- Technical Package Content Grid -->
+      <div class="p-6 sm:p-10 space-y-10">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <!-- Left 7 Cols: Daily Schedule & Training Structure -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <h3 class="font-display text-xl font-black text-lake-950 flex items-center gap-2.5 border-b-2 border-lake-100 pb-3">
+                <i class="fa-regular fa-clock text-lake-600"></i>
+                <span>Camp Schedule & Daily Training Format</span>
+              </h3>
+
+              <div class="mt-4 space-y-4">
+                <div class="bg-gradient-to-r from-emerald-50 to-teal-50 border-2 border-emerald-300 rounded-2xl p-4">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-black uppercase tracking-wider text-emerald-800">Early Arrival & Check-In</span>
+                    <span class="text-xs font-extrabold bg-emerald-600 text-white px-2.5 py-0.5 rounded-full" data-camp="earlyArrivalDate">August 15, 2027</span>
+                  </div>
+                  <p class="text-sm text-slate-700 mt-1.5">
+                    Campers are welcome to arrive at Indian Lake Lodge on <strong class="text-emerald-950" data-camp="earlyArrivalDate">August 15</strong> to settle into their cabins, unpack, and enjoy the lake before training begins the next morning.
+                  </p>
+                </div>
+
+                <div class="bg-sky-50/70 rounded-2xl p-4 sm:p-5 border-2 border-lake-500/25">
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                    <span class="text-xs font-black uppercase tracking-wider text-lake-700">Daily Camp Itinerary</span>
+                    <span class="text-xs font-bold bg-lake-800 text-white px-2.5 py-0.5 rounded-full">All 5 Training Days</span>
+                  </div>
+                  <h4 class="font-display font-extrabold text-lake-950 text-base" data-camp="campDates">August 16 – August 20, 2027</h4>
+
+                  <div class="mt-3 divide-y divide-lake-200/70 text-sm text-slate-800">
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                      <span class="font-extrabold text-lake-800 sm:w-40 shrink-0"><i class="fa-regular fa-bell mr-1.5 text-sunset-600"></i>7:00 AM</span>
+                      <span class="font-semibold">Wake-Up Call</span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                      <span class="font-extrabold text-lake-800 sm:w-40 shrink-0"><i class="fa-solid fa-mug-hot mr-1.5 text-sunset-600"></i>7:30 AM</span>
+                      <span class="font-semibold">Breakfast &amp; Morning Announcements</span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 bg-white px-3 rounded-xl shadow-sm my-1 border-l-4 border-lake-600">
+                      <span class="font-black text-lake-900 sm:w-40 shrink-0"><i class="fa-solid fa-medal mr-1.5 text-lake-600"></i>9:00 AM – 10:30 AM</span>
+                      <span class="font-extrabold text-lake-950">Judo Session I <span class="font-medium text-slate-600 text-xs sm:text-sm">(Technical Clinics &amp; Fundamentals)</span></span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 bg-white px-3 rounded-xl shadow-sm my-1 border-l-4 border-pine-600">
+                      <span class="font-black text-pine-900 sm:w-40 shrink-0"><i class="fa-solid fa-yin-yang mr-1.5 text-pine-600"></i>10:30 AM – 11:30 AM</span>
+                      <span class="font-extrabold text-pine-950">Kata Session</span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                      <span class="font-extrabold text-lake-800 sm:w-40 shrink-0"><i class="fa-solid fa-utensils mr-1.5 text-sunset-600"></i>12:00 PM</span>
+                      <span class="font-semibold">Lunch</span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 bg-white px-3 rounded-xl shadow-sm my-1 border-l-4 border-sunset-500">
+                      <span class="font-black text-lake-900 sm:w-40 shrink-0"><i class="fa-solid fa-medal mr-1.5 text-sunset-600"></i>1:30 PM – 3:00 PM</span>
+                      <span class="font-extrabold text-lake-950">Judo Session II <span class="font-medium text-slate-600 text-xs sm:text-sm">(Tachi-waza, Gripping &amp; Ne-waza)</span></span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                      <span class="font-extrabold text-lake-800 sm:w-40 shrink-0"><i class="fa-solid fa-utensils mr-1.5 text-sunset-600"></i>5:00 PM</span>
+                      <span class="font-semibold">Supper</span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 bg-white px-3 rounded-xl shadow-sm my-1 border-l-4 border-dojo-600">
+                      <span class="font-black text-lake-900 sm:w-40 shrink-0"><i class="fa-solid fa-medal mr-1.5 text-dojo-600"></i>6:00 PM – 7:30 PM</span>
+                      <span class="font-extrabold text-lake-950">Judo Session III <span class="font-medium text-slate-600 text-xs sm:text-sm">(Randori &amp; Application)</span></span>
+                    </div>
+                    <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                      <span class="font-extrabold text-lake-800 sm:w-40 shrink-0"><i class="fa-solid fa-moon mr-1.5 text-indigo-600"></i>10:00 PM</span>
+                      <span class="font-semibold">Lights Out</span>
+                    </div>
+                  </div>
+
+                  <p class="text-xs text-pine-900 font-semibold mt-3 pt-2.5 border-t border-lake-200 flex items-center gap-1.5">
+                    <i class="fa-solid fa-apple-whole text-pine-600"></i>
+                    <span>Water, fresh fruit, and snacks are available at all times between sessions.</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 5 Cols: Required Gear & Camp Inquiries -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <h3 class="font-display text-xl font-black text-lake-950 flex items-center gap-2.5 border-b-2 border-lake-100 pb-3">
+                <i class="fa-solid fa-suitcase text-sunset-600"></i>
+                <span>Eligibility, Required Gear & What to Pack</span>
+              </h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-award text-sunset-600 mt-1"></i>
+                  <span><strong>Minimum Rank Requirement:</strong> Campers must hold at least a <strong class="text-lake-900" data-camp="minRankFull">Yellow Belt (5th Kyu)</strong> to register and participate on the mats.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-pine-600 mt-1"></i>
+                  <span><strong>Judogi (2 recommended):</strong> White or blue judogi in clean, good repair, plus your current rank belt (<span data-camp="minRankShort">Yellow Belt</span> or higher).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-pine-600 mt-1"></i>
+                  <span><strong>Zori / Sandals:</strong> Mandatory footwear when walking off the tatami mats.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-pine-600 mt-1"></i>
+                  <span><strong>Refillable Water Bottle:</strong> Cold water stations available 24/7.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-pine-600 mt-1"></i>
+                  <span><strong>Personal Toiletries &amp; Swimming Towel:</strong> Swimming towel for Indian Lake, personal toiletries, and athletic tape/braces if needed.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i class="fa-solid fa-check text-pine-600 mt-1"></i>
+                  <span><strong>Casual & Outdoor Wear:</strong> Bug spray, sunscreen, and comfortable clothes for evenings.</span>
+                </li>
+              </ul>
+
+              <div class="mt-4 bg-gradient-to-r from-sky-50 to-indigo-50 border-2 border-lake-500/30 rounded-2xl p-4 text-sm text-lake-950">
+                <p class="font-extrabold flex items-center gap-2 text-lake-800">
+                  <i class="fa-solid fa-bed text-lake-600"></i> Leave Your Bedding at Home!
+                </p>
+                <p class="text-xs text-slate-700 mt-1">
+                  Bedding is supplied for all campers at Indian Lake Lodge, and every cabin features at least one private shower and a screened-in porch.
+                </p>
+              </div>
+            </div>
+
+            <!-- Camp Director Inquiries Card -->
+            <div class="bg-gradient-to-br from-amber-50 to-orange-50 border-2 border-sunset-400/50 rounded-2xl p-5 text-sm shadow-sm">
+              <h4 class="font-display font-black text-lake-950 mb-1">Camp Inquiries &amp; Questions</h4>
+              <p class="text-slate-700 text-xs leading-relaxed">
+                All camp inquiries and questions go directly to <strong class="text-lake-950">Camp Director <span data-camp="directorName">Preston Delorme</span></strong> via phone, text, or email:
+              </p>
+              <div class="mt-3 space-y-2 text-xs sm:text-sm">
+                <div class="flex flex-wrap items-center gap-2">
+                  <a data-camp-href="directorTel" href="tel:+18072200720" class="inline-flex items-center gap-1.5 bg-lake-800 hover:bg-lake-700 text-white font-extrabold px-3.5 py-2 rounded-xl transition-colors shadow-sm">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call <span data-camp="directorPhone">1-807-220-0720</span></span>
+                  </a>
+                  <a data-camp-href="directorSms" href="sms:+18072200720" class="inline-flex items-center gap-1.5 bg-pine-700 hover:bg-pine-600 text-white font-extrabold px-3.5 py-2 rounded-xl transition-colors shadow-sm">
+                    <i class="fa-solid fa-comment-sms"></i>
+                    <span>Text <span data-camp="directorPhone">1-807-220-0720</span></span>
+                  </a>
+                </div>
+                <div>
+                  <a data-camp-href="directorMailto" href="mailto:prestondelorme_d33@hotmail.ca" class="inline-flex items-center gap-2 text-lake-800 font-extrabold hover:underline break-all">
+                    <i class="fa-solid fa-envelope text-dojo-600"></i>
+                    <span data-camp="directorEmail">prestondelorme_d33@hotmail.ca</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Directions to Indian Lake Lodge -->
+        <div class="border-t-2 border-slate-100 pt-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+            <div>
+              <h3 class="font-display text-xl font-black text-lake-950 flex items-center gap-2.5">
+                <i class="fa-solid fa-map-location-dot text-pine-700"></i>
+                <span>Directions to Indian Lake Lodge</span>
+              </h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Destination Address: <strong class="text-lake-950">Indian Lake Lodge, 72 Indian Lake Camp Rd, Vermilion Bay, Ontario</strong>
+              </p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=72+Indian+Lake+Camp+Rd,+Vermilion+Bay,+ON" target="_blank" rel="noopener noreferrer"
+              class="no-print inline-flex items-center justify-center gap-2 bg-gradient-to-r from-pine-700 to-lake-700 hover:from-pine-600 hover:to-lake-600 text-white font-extrabold px-5 py-3 rounded-xl text-sm transition-all shadow-md shrink-0">
+              <i class="fa-solid fa-diamond-turn-right"></i>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <div class="bg-sky-50/80 rounded-2xl p-5 border-2 border-lake-500/20">
+              <div class="text-xs font-black uppercase tracking-wider text-lake-700 mb-1.5">From the West (Kenora / Winnipeg)</div>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                Travel east on <strong>Trans-Canada Highway 17</strong> into <strong>Vermilion Bay, ON</strong> (approx. 1 hour east of Kenora). Turn north onto <strong>Highway 105 (Red Lake Rd)</strong>, then follow signs to <strong>Indian Lake Camp Rd</strong> and continue to <strong>72 Indian Lake Camp Rd</strong>.
+              </p>
+            </div>
+
+            <div class="bg-emerald-50/80 rounded-2xl p-5 border-2 border-pine-600/20">
+              <div class="text-xs font-black uppercase tracking-wider text-pine-800 mb-1.5">From the East (Dryden / Thunder Bay)</div>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                Travel west on <strong>Trans-Canada Highway 17</strong> to <strong>Vermilion Bay, ON</strong> (approx. 35 minutes west of Dryden). Turn north onto <strong>Highway 105</strong>, follow local signage to <strong>Indian Lake Camp Rd</strong>, and proceed to <strong>#72</strong> on the lakefront.
+              </p>
+            </div>
+
+            <div class="bg-gradient-to-br from-lake-900 to-lake-950 text-white rounded-2xl p-5 flex flex-col justify-between relative overflow-hidden border border-lake-500/40">
+              <div class="relative z-10">
+                <div class="text-xs font-black uppercase tracking-wider text-sunset-300 mb-2">Approximate Travel Times</div>
+                <div class="space-y-1.5 text-sm">
+                  <div class="flex justify-between">
+                    <span class="text-sky-200">From Dryden:</span>
+                    <span class="font-bold">~35 mins drive</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-sky-200">From Kenora:</span>
+                    <span class="font-bold">~1 hr drive</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-sky-200">From Winnipeg:</span>
+                    <span class="font-bold">~3 hrs 15 mins drive</span>
+                  </div>
+                </div>
+              </div>
+              <div class="relative z-10 mt-4 pt-3 border-t border-white/15 text-xs text-sky-200 space-y-1">
+                <div class="font-extrabold text-white">Questions? Contact Camp Director <span data-camp="directorName">Preston Delorme</span></div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <a data-camp-href="directorTel" href="tel:+18072200720" class="hover:text-sunset-300 underline"><i class="fa-solid fa-phone mr-1"></i><span data-camp="directorPhone">1-807-220-0720</span></a>
+                  <a data-camp-href="directorSms" href="sms:+18072200720" class="hover:text-sunset-300 underline"><i class="fa-solid fa-comment-sms mr-1"></i>Text</a>
+                  <a data-camp-href="directorMailto" href="mailto:prestondelorme_d33@hotmail.ca" class="hover:text-sunset-300 underline break-all"><i class="fa-solid fa-envelope mr-1"></i><span data-camp="directorEmail">prestondelorme_d33@hotmail.ca</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION & E-TRANSFER PAYMENT SECTION -->
+  <section id="register" class="py-16 sm:py-20 bg-gradient-to-br from-lake-950 via-lake-900 to-pine-950 text-white relative overflow-hidden">
+    <!-- Dynamic Lake Waves & Sunset Glow -->
+    <div class="absolute inset-0 opacity-15 pointer-events-none">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="wave-pattern" width="120" height="24" patternUnits="userSpaceOnUse">
+            <path d="M0 12 Q 30 0, 60 12 T 120 12" fill="none" stroke="#38bdf8" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#wave-pattern)"/>
+      </svg>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span class="inline-block bg-sunset-500/20 text-sunset-300 border border-sunset-400/40 font-extrabold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full">
+          Secure Your Cabin & Mat Spot
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-white mt-3">Camper Registration</h2>
+        <p class="text-slate-200 mt-3 text-base sm:text-lg">
+          Complete the form below to join the official <span data-camp="campTitle">NWO Super Judo Camp</span> Roster. Send your <strong class="text-sunset-300" data-camp="feeShort">$300</strong> e-Transfer now or choose to pay later.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left 7 Cols: Registration Form -->
+        <div class="lg:col-span-7 bg-white text-slate-800 rounded-3xl p-6 sm:p-9 shadow-2xl border-2 border-sunset-400/40">
+          <form id="registration-form" class="space-y-5" novalidate>
+            <div class="border-b-2 border-slate-100 pb-4 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="font-display text-xl font-black text-lake-950">Camper Information</h3>
+                <p class="text-xs text-amber-800 font-bold mt-0.5"><i class="fa-solid fa-award text-sunset-500 mr-1"></i>Eligibility: Campers must hold at least a <span data-camp="minRankFull">Yellow Belt (5th Kyu)</span> to register and attend.</p>
+              </div>
+              <span class="text-xs font-extrabold bg-lake-800 text-white px-3 py-1 rounded-full">All fields required</span>
+            </div>
+
+            <!-- Full Name & Belt Rank -->
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="reg-name" class="block text-sm font-bold text-slate-700 mb-1.5">Camper Full Name *</label>
+                <input type="text" id="reg-name" name="fullName" required placeholder="Enter camper's full name"
+                  class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-lake-600 focus:ring-2 focus:ring-lake-600/20 outline-none transition-all text-sm" />
+              </div>
+
+              <div>
+                <label for="reg-belt" class="block text-sm font-bold text-slate-700 mb-1.5">Current Belt Rank (<span data-camp="minRankShort">Yellow Belt</span> Min.) *</label>
+                <select id="reg-belt" name="beltRank" required
+                  class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-lake-600 focus:ring-2 focus:ring-lake-600/20 outline-none transition-all text-sm bg-white">
+                  <option value="" disabled selected>Select belt rank (Yellow Belt min.)...</option>
+                  <option value="Yellow Belt (5th Kyu)">Yellow Belt (5th Kyu)</option>
+                  <option value="Orange Belt (4th Kyu)">Orange Belt (4th Kyu)</option>
+                  <option value="Green Belt (3rd Kyu)">Green Belt (3rd Kyu)</option>
+                  <option value="Blue Belt (2nd Kyu)">Blue Belt (2nd Kyu)</option>
+                  <option value="Brown Belt (1st Kyu)">Brown Belt (1st Kyu)</option>
+                  <option value="Black Belt - Shodan (1st Dan)">Black Belt - Shodan (1st Dan)</option>
+                  <option value="Black Belt - Nidan (2nd Dan)">Black Belt - Nidan (2nd Dan)</option>
+                  <option value="Black Belt - Sandan (3rd Dan)">Black Belt - Sandan (3rd Dan)</option>
+                  <option value="Black Belt - Yondan (4th Dan)">Black Belt - Yondan (4th Dan)</option>
+                  <option value="Black Belt - Godan (5th Dan)">Black Belt - Godan (5th Dan)</option>
+                  <option value="Black Belt - Rokudan+ (6th Dan+)">Black Belt - Rokudan+ (6th Dan+)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Email Address -->
+            <div>
+              <label for="reg-email" class="block text-sm font-bold text-slate-700 mb-1.5">Email Address *</label>
+              <input type="email" id="reg-email" name="email" required placeholder="camper@example.com"
+                class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-lake-600 focus:ring-2 focus:ring-lake-600/20 outline-none transition-all text-sm" />
+            </div>
+
+            <!-- Home Address -->
+            <div>
+              <label for="reg-address" class="block text-sm font-bold text-slate-700 mb-1.5">Home Address (Street, City, Province/State, Postal Code) *</label>
+              <input type="text" id="reg-address" name="homeAddress" required placeholder="e.g. 123 Main St, Kenora, ON P9N 1A1"
+                class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-lake-600 focus:ring-2 focus:ring-lake-600/20 outline-none transition-all text-sm" />
+            </div>
+
+            <!-- Medical Concerns & Allergies -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="reg-medical" class="block text-sm font-bold text-slate-700">Medical Concerns & Allergies *</label>
+                <button type="button" id="fill-none-medical" class="text-xs font-extrabold text-lake-700 hover:underline">
+                  Set as "None"
+                </button>
+              </div>
+              <textarea id="reg-medical" name="medical" rows="3" required placeholder="List any food allergies, medications, asthma/EpiPen needs, or medical conditions (or enter 'None')"
+                class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-lake-600 focus:ring-2 focus:ring-lake-600/20 outline-none transition-all text-sm"></textarea>
+            </div>
+
+            <!-- Payment Option Choice (Pay Now vs Pay Later) -->
+            <div class="pt-2">
+              <label class="block text-sm font-bold text-slate-700 mb-2">Payment Option (<span data-camp="feeShort">$300</span> Flat Rate) *</label>
+              <div class="grid sm:grid-cols-2 gap-3">
+                <label class="cursor-pointer border-2 border-lake-600 bg-sky-50/80 rounded-2xl p-4 flex items-start gap-3 transition-all" id="label-pay-now">
+                  <input type="radio" name="paymentChoice" value="Paid" checked class="mt-1 accent-lake-700 w-4 h-4" />
+                  <div>
+                    <span class="font-extrabold text-lake-950 text-sm block">Pay Now via e-Transfer</span>
+                    <span class="text-xs text-slate-600 block mt-0.5">Sending <span data-camp="feeShort">$300</span> e-Transfer now to <span class="font-bold text-lake-800" data-camp="etransferEmail">nwojudosupercamp@gmail.com</span></span>
+                  </div>
+                </label>
+
+                <label class="cursor-pointer border-2 border-slate-200 hover:border-slate-300 rounded-2xl p-4 flex items-start gap-3 transition-all" id="label-pay-later">
+                  <input type="radio" name="paymentChoice" value="Unpaid" class="mt-1 accent-lake-700 w-4 h-4" />
+                  <div>
+                    <span class="font-extrabold text-lake-950 text-sm block">Register Now, Pay Later</span>
+                    <span class="text-xs text-slate-600 block mt-0.5">Reserve spot on roster now and e-Transfer <span data-camp="feeShort">$300</span> before camp</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Validation Error Banner -->
+            <div id="form-error-box" class="hidden bg-red-50 border-2 border-red-300 text-red-700 text-sm font-semibold px-4 py-3 rounded-xl flex items-center gap-2">
+              <i class="fa-solid fa-circle-exclamation"></i>
+              <span id="form-error-text">Please complete all required fields.</span>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="w-full bg-gradient-to-r from-sunset-500 via-amber-500 to-dojo-600 hover:from-sunset-400 hover:to-dojo-500 text-white font-extrabold py-4 px-6 rounded-2xl shadow-xl transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2 text-base">
+              <i class="fa-solid fa-check-circle"></i>
+              <span>Complete Camp Registration</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right 5 Cols: e-Transfer Instructions & Fee Summary -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-lake-900/95 border-2 border-lake-500/50 rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+              <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">
+                Interac e-Transfer
+              </span>
+              <span class="text-2xl font-display font-black text-sunset-300" data-camp="feeFull">$300 CAD</span>
+            </div>
+
+            <h3 class="font-display text-xl font-black text-white">How to Pay Camp Fees</h3>
+            <p class="text-sm text-slate-200 mt-2 leading-relaxed">
+              The camp fee is a flat <strong class="text-white" data-camp="feeShort">$300</strong> for all campers—there are <strong class="text-sunset-300">no early bird fees</strong> or hidden charges.
+            </p>
+
+            <!-- Copyable e-Transfer Email Box -->
+            <div class="mt-5 bg-lake-950 border-2 border-sunset-400/50 rounded-2xl p-4">
+              <span class="text-xs text-sunset-300 font-extrabold uppercase tracking-wider block mb-1">Send e-Transfer To:</span>
+              <div class="flex items-center justify-between gap-2">
+                <code id="etransfer-email-text" data-camp="etransferEmail" class="text-sm sm:text-base font-extrabold text-white break-all">nwojudosupercamp@gmail.com</code>
+                <button type="button" id="copy-email-btn" class="bg-gradient-to-r from-lake-600 to-pine-600 hover:from-lake-500 hover:to-pine-500 text-white text-xs font-extrabold px-3.5 py-2 rounded-xl shrink-0 transition-colors flex items-center gap-1.5 shadow">
+                  <i class="fa-regular fa-copy"></i>
+                  <span>Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <ul class="mt-5 space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-sunset-500 text-lake-950 text-xs font-black flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <span>Include the <strong>camper's full name</strong> in the e-Transfer message/memo field.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-sunset-500 text-lake-950 text-xs font-black flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <span>You can <strong>Pay Now</strong> when registering or select <strong>Pay Later</strong> to hold your spot on the roster.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-5 h-5 rounded-full bg-sunset-500 text-lake-950 text-xs font-black flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <span>Your status on the Camp Roster can be toggled between <strong>Paid</strong> and <strong>Unpaid</strong> once your e-Transfer is received.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE CAMP ROSTER SECTION (ZERO FAKE NAMES) -->
+  <section id="roster-section" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+      <div>
+        <span class="inline-block bg-lake-700/10 text-lake-800 border border-lake-700/20 font-extrabold text-xs uppercase tracking-widest px-3.5 py-1 rounded-full">
+          Official Camper List
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-black text-lake-950 mt-3">Camp Roster & Registration Records</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+          Live roster of registered campers with attached registration details and payment status. Camp organizers can toggle Paid/Unpaid status or export records below.
+        </p>
+      </div>
+
+      <!-- Summary Counters -->
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="bg-white border-2 border-lake-500/30 rounded-2xl px-4 py-2.5 shadow-sm">
+          <span class="text-xs font-bold text-slate-500 block">Total Registered</span>
+          <span id="stat-total" class="text-xl font-display font-black text-lake-950">0</span>
+        </div>
+        <div class="bg-emerald-50 border-2 border-emerald-400/50 rounded-2xl px-4 py-2.5 shadow-sm">
+          <span class="text-xs font-bold text-emerald-700 block">Paid (<span data-camp="feeShort">$300</span>)</span>
+          <span id="stat-paid" class="text-xl font-display font-black text-emerald-800">0</span>
+        </div>
+        <div class="bg-amber-50 border-2 border-amber-400/50 rounded-2xl px-4 py-2.5 shadow-sm">
+          <span class="text-xs font-bold text-amber-800 block">Unpaid (Pay Later)</span>
+          <span id="stat-unpaid" class="text-xl font-display font-black text-amber-900">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Roster Filter & CSV Export Toolbar -->
+    <div class="bg-white rounded-3xl shadow-xl border-2 border-lake-500/20 overflow-hidden">
+      <div class="p-4 sm:p-5 bg-gradient-to-r from-lake-50 to-sky-50 border-b border-lake-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="relative">
+            <i class="fa-solid fa-magnifying-glass text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 text-xs"></i>
+            <input type="text" id="roster-search" placeholder="Search name, belt, city..." class="pl-9 pr-4 py-2 rounded-xl border border-slate-300 text-sm bg-white focus:border-lake-600 outline-none" />
+          </div>
+          <select id="roster-filter-status" class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white font-semibold text-slate-700 outline-none">
+            <option value="ALL">All Payment Statuses</option>
+            <option value="Paid">Paid Only</option>
+            <option value="Unpaid">Unpaid Only</option>
+          </select>
+        </div>
+
+        <button type="button" id="export-csv-btn" class="inline-flex items-center justify-center gap-2 bg-lake-800 hover:bg-lake-700 text-white font-bold px-4 py-2 rounded-xl text-xs sm:text-sm transition-colors shadow-sm">
+          <i class="fa-solid fa-file-csv"></i>
+          <span>Export Roster CSV</span>
+        </button>
+      </div>
+
+      <!-- Empty State (Shown when 0 campers are registered - ZERO FAKE NAMES) -->
+      <div id="roster-empty-state" class="py-16 px-6 text-center">
+        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-lake-100 to-sky-100 text-lake-700 flex items-center justify-center mx-auto mb-4 border-2 border-lake-200 shadow-sm">
+          <i class="fa-solid fa-clipboard-list text-2xl"></i>
+        </div>
+        <h3 class="font-display text-xl font-black text-lake-950">No Campers Registered Yet</h3>
+        <p class="text-slate-500 text-sm max-w-md mx-auto mt-2">
+          The camp roster is currently empty. Use the registration form above to add the first camper—their full registration information and Paid/Unpaid status will appear right here.
+        </p>
+        <a href="#register" class="inline-flex items-center gap-2 mt-5 bg-gradient-to-r from-sunset-500 to-dojo-600 text-white font-extrabold px-6 py-3 rounded-xl text-sm transition-all shadow-md hover:-translate-y-0.5">
+          <i class="fa-solid fa-arrow-up"></i>
+          <span>Go to Registration Form</span>
+        </a>
+      </div>
+
+      <!-- Roster List Container -->
+      <div id="roster-list-container" class="hidden divide-y divide-slate-200"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-lake-950 text-slate-300 border-t-4 border-sunset-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-3 gap-8 items-start">
+        <div>
+          <span class="font-display font-black text-lg text-white tracking-wide block" data-camp="campTitle">NWO SUPER JUDO CAMP</span>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            <span data-camp="campDates">August 16–20, 2027</span> (Early Arrival <span data-camp="earlyArrivalDate">August 15</span>)<br>
+            Indian Lake Lodge • 72 Indian Lake Camp Rd<br>
+            Vermilion Bay, Ontario
+          </p>
+          <button type="button" id="footer-open-director-editor-btn" class="mt-4 inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-sunset-300 border border-sunset-400/40 text-xs font-extrabold px-4 py-2.5 rounded-xl transition-colors">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Director Edit Mode (Dates, Guest & Photos)</span>
+          </button>
+        </div>
+        <div>
+          <h4 class="font-bold text-sunset-300 text-sm uppercase tracking-wider mb-3">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#guest-senseis" class="hover:text-sunset-300 transition-colors">Special Guest <span data-camp="guestName">Ryuuki Ookubo</span></a></li>
+            <li><a href="#accommodations" class="hover:text-sunset-300 transition-colors">Meals & Cabin Lodgings</a></li>
+            <li><a href="#photo-gallery" class="hover:text-sunset-300 transition-colors">Camp Photo Gallery (Upload / Download)</a></li>
+            <li><a href="#technical-package" class="hover:text-sunset-300 transition-colors">Technical Package & Directions</a></li>
+            <li><a href="#register" class="hover:text-sunset-300 transition-colors">Camper Registration (<span data-camp="feeShort">$300</span>)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-sunset-300 text-sm uppercase tracking-wider mb-3">Inquiries &amp; e-Transfer</h4>
+          <p class="text-sm text-slate-300">
+            Inquiries &amp; questions go to <strong class="text-white">Camp Director <span data-camp="directorName">Preston Delorme</span></strong>:
+          </p>
+          <p class="text-sm text-sky-300 font-bold mt-1">
+            Phone / Text: <a data-camp-href="directorTel" href="tel:+18072200720" class="hover:underline" data-camp="directorPhone">1-807-220-0720</a> (<a data-camp-href="directorSms" href="sms:+18072200720" class="hover:underline">SMS</a>)
+          </p>
+          <p class="text-sm text-sky-300 font-bold mt-0.5 break-all">
+            Email: <a data-camp-href="directorMailto" href="mailto:prestondelorme_d33@hotmail.ca" class="hover:underline" data-camp="directorEmail">prestondelorme_d33@hotmail.ca</a>
+          </p>
+          <p class="text-xs text-slate-300 mt-3">
+            e-Transfer (<span data-camp="feeFull">$300 CAD</span>): <span class="text-emerald-300 font-bold" data-camp="etransferEmail">nwojudosupercamp@gmail.com</span>
+          </p>
+        </div>
+      </div>
+      <div class="border-t border-lake-800/80 mt-8 pt-6 text-xs text-slate-400 flex flex-col sm:flex-row justify-between items-center gap-2">
+        <span>© <span data-camp="copyrightYear">2027</span> <span data-camp="campTitle">NWO Super Judo Camp</span>. All rights reserved.</span>
+        <span>Vermilion Bay, Northwestern Ontario</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR VIEWING & DOWNLOADING FULL-SIZE PICTURES -->
+  <div id="photo-lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-lake-950 border-2 border-sunset-400/50 rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-4 border-b border-white/15">
+        <h3 id="lightbox-title" class="font-display font-bold text-white text-base sm:text-lg truncate pr-4">Camp Photo</h3>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="lightbox-download-btn" class="inline-flex items-center gap-1.5 bg-pine-600 hover:bg-pine-500 text-white text-xs sm:text-sm font-extrabold px-4 py-2 rounded-xl transition-colors">
+            <i class="fa-solid fa-download"></i>
+            <span>Download Picture</span>
+          </button>
+          <button type="button" id="lightbox-close-btn" class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10">
+            <i class="fa-solid fa-xmark text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <div class="p-4 sm:p-6 bg-black/50 flex items-center justify-center max-h-[75vh]">
+        <img id="lightbox-img" src="" alt="Full Size Camp Photo" class="max-h-[68vh] w-auto rounded-2xl object-contain shadow-lg" />
+      </div>
+    </div>
+  </div>
+
+  <!-- DIRECTOR EDIT MODE MODAL (Update Dates, Special Guest, Custom Photos & Export Standalone HTML) -->
+  <div id="director-editor-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border-2 border-lake-500/40 my-8 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-lake-700">Annual Website & Media Editor</span>
+          <h3 class="font-display text-2xl font-black text-lake-950">Edit Camp Dates, Special Guest & Photos</h3>
+          <p class="text-xs text-slate-500 mt-1">
+            Customize dates, special guest details, or upload custom photos for future years. Export an updated standalone HTML file anytime.
+          </p>
+        </div>
+        <button type="button" id="close-director-editor-btn" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+          <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+      </div>
+
+      <form id="director-editor-form" class="mt-5 space-y-4">
+        <!-- Custom Photos Upload & Download Controls -->
+        <div class="bg-sky-50/80 p-4 rounded-2xl border-2 border-lake-500/30 space-y-3">
+          <h4 class="text-xs font-black uppercase tracking-wider text-lake-800">1. Upload / Download Website Photos</h4>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div class="bg-white p-3 rounded-xl border border-slate-200">
+              <div class="text-xs font-extrabold text-slate-800 mb-1.5">Hero Background Picture</div>
+              <div class="flex flex-wrap items-center gap-2">
+                <label for="modal-hero-upload" class="cursor-pointer bg-lake-700 hover:bg-lake-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-upload"></i> Upload
+                </label>
+                <input type="file" id="modal-hero-upload" accept="image/*" class="hidden" />
+                <button type="button" id="modal-hero-clear" class="text-xs font-bold text-slate-600 hover:text-red-600 px-2.5 py-1.5 rounded-lg border border-slate-200">
+                  Use Default Art
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-white p-3 rounded-xl border border-slate-200">
+              <div class="text-xs font-extrabold text-slate-800 mb-1.5">Special Guest Portrait</div>
+              <div class="flex flex-wrap items-center gap-2">
+                <label for="modal-guest-upload" class="cursor-pointer bg-dojo-600 hover:bg-dojo-500 text-white text-xs font-bold px-3 py-1.5 rounded-lg inline-flex items-center gap-1.5">
+                  <i class="fa-solid fa-upload"></i> Upload
+                </label>
+                <input type="file" id="modal-guest-upload" accept="image/*" class="hidden" />
+                <button type="button" id="modal-guest-clear" class="text-xs font-bold text-slate-600 hover:text-red-600 px-2.5 py-1.5 rounded-lg border border-slate-200">
+                  Use Crest
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Camp Dates & Year -->
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+          <h4 class="text-xs font-black uppercase tracking-wider text-lake-800">2. Camp Dates & Year</h4>
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Camp Dates</label>
+              <input type="text" id="edit-camp-dates" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Early Arrival Date</label>
+              <input type="text" id="edit-early-arrival" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Camp Start Day</label>
+              <input type="text" id="edit-start-date" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Camp Title</label>
+              <input type="text" id="edit-camp-title" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Copyright Year</label>
+              <input type="text" id="edit-copyright-year" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Special Guest & Senseis -->
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+          <h4 class="text-xs font-black uppercase tracking-wider text-lake-800">3. Special Guest & Attending Senseis</h4>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Special Guest Full Name</label>
+              <input type="text" id="edit-guest-name" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Guest Rank (Short, e.g. 3rd Dan)</label>
+              <input type="text" id="edit-guest-rank-short" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Guest Rank (Full, e.g. Sandan (3rd Dan))</label>
+              <input type="text" id="edit-guest-rank-full" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Origin Badge (e.g. JAPAN)</label>
+              <input type="text" id="edit-guest-origin-badge" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Hero Subtitle (e.g. 3rd Dan • Direct from Japan)</label>
+              <input type="text" id="edit-guest-subtitle" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Number of Senseis (e.g. 10+ Senseis)</label>
+              <input type="text" id="edit-sensei-count" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Special Guest Bio / Description</label>
+            <textarea id="edit-guest-bio" rows="3" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white"></textarea>
+          </div>
+        </div>
+
+        <!-- Fee, E-Transfer & Camp Director Contact -->
+        <div class="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
+          <h4 class="text-xs font-black uppercase tracking-wider text-lake-800">4. Camp Fee, e-Transfer & Director Contact</h4>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Camp Fee (e.g. $300)</label>
+              <input type="text" id="edit-fee-short" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">e-Transfer Email Address</label>
+              <input type="email" id="edit-etransfer-email" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+          <div class="grid sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Camp Director Name</label>
+              <input type="text" id="edit-director-name" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Director Phone / Text</label>
+              <input type="text" id="edit-director-phone" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Director Email</label>
+              <input type="email" id="edit-director-email" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm bg-white" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200">
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="reset-camp-settings-btn" class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-xs font-extrabold">
+              Reset Defaults
+            </button>
+            <button type="button" id="download-updated-html-btn" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-pine-700 hover:bg-pine-600 text-white text-xs font-extrabold shadow">
+              <i class="fa-solid fa-download"></i>
+              <span>Download Updated HTML File</span>
+            </button>
+          </div>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-sunset-500 to-dojo-600 text-white text-sm font-extrabold shadow-md">
+            Save & Apply Changes
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Custom Confirmation Modal for Deleting a Registrant -->
+  <div id="delete-confirm-modal" class="hidden fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+      <div class="flex items-center gap-3 text-dojo-600 mb-3">
+        <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-trash-can"></i>
+        </div>
+        <h3 class="font-display text-lg font-black text-slate-900">Remove Camper from Roster?</h3>
+      </div>
+      <p class="text-sm text-slate-600 leading-relaxed">
+        Are you sure you want to remove <strong id="delete-camper-name" class="text-slate-900">this camper</strong> from the camp roster? This action cannot be undone.
+      </p>
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button type="button" id="cancel-delete-btn" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-100 text-sm font-bold">
+          Cancel
+        </button>
+        <button type="button" id="confirm-delete-btn" class="px-4 py-2.5 rounded-xl bg-dojo-600 hover:bg-dojo-700 text-white text-sm font-bold shadow-sm">
+          Yes, Remove
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION JAVASCRIPT -->
+  <script>
+    (function () {
+      const STORAGE_KEY = 'nwo_super_judo_camp_2027_roster_v1';
+      const SETTINGS_STORAGE_KEY = 'nwo_super_judo_camp_settings_v2';
+      const GALLERY_STORAGE_KEY = 'nwo_super_judo_camp_gallery_v1';
+
+      // Default Camp Settings
+      const DEFAULT_CAMP_SETTINGS = {
+        campTitle: 'NWO Super Judo Camp',
+        campDates: 'August 16–20, 2027',
+        earlyArrivalDate: 'August 15, 2027',
+        campStartDate: 'August 16',
+        copyrightYear: '2027',
+        guestName: 'Ryuuki Ookubo',
+        guestRankShort: '3rd Dan',
+        guestRankFull: 'Sandan (3rd Dan)',
+        guestOriginBadge: 'JAPAN',
+        guestOriginTag: 'Featured Guest from Japan',
+        guestSubtitle: '3rd Dan • Direct from Japan',
+        guestRoleLine: '3rd Dan Black Belt • Japan',
+        guestHeroSummary: 'Train directly under Sensei Ryuuki Ookubo from Japan, alongside 10+ regional Senseis bringing diverse competitive and technical judo expertise to the tatami.',
+        guestBio: 'We are honored to welcome Sensei Ryuuki Ookubo from Japan as our featured guest clinician for the NWO Super Judo Camp. Campers will benefit from hands-on technical clinics focusing on crisp kuzushi (off-balancing), gripping strategies, dynamic tachi-waza entries, and high-percentage ne-waza transitions.',
+        senseiCount: '10+ Senseis',
+        minRankShort: 'Yellow Belt',
+        minRankFull: 'Yellow Belt (5th Kyu)',
+        feeShort: '$300',
+        feeFull: '$300 CAD',
+        etransferEmail: 'nwojudosupercamp@gmail.com',
+        directorName: 'Preston Delorme',
+        directorPhone: '1-807-220-0720',
+        directorEmail: 'prestondelorme_d33@hotmail.ca',
+        heroBgDataUrl: '',
+        guestPhotoDataUrl: ''
+      };
+
+      // Application State
+      let campSettings = { ...DEFAULT_CAMP_SETTINGS };
+      let roster = [];
+      let customGalleryPhotos = [];
+      let pendingDeleteId = null;
+      let currentLightboxPhoto = null;
+
+      // Utility: HTML Escape
+      function escapeHTML(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      // Utility: Toast Notification
+      function showToast(title, message, type = 'success') {
+        const container = document.getElementById('toast-container');
+        if (!container) return;
+        const toast = document.createElement('div');
+        const accentClass = type === 'info'
+          ? 'border-lake-500 bg-lake-950 text-white'
+          : type === 'error'
+          ? 'border-dojo-600 bg-red-950 text-white'
+          : 'border-emerald-400 bg-lake-950 text-white';
+        const iconHtml = type === 'info'
+          ? '<i class="fa-solid fa-circle-info text-sky-400 text-lg mt-0.5"></i>'
+          : type === 'error'
+          ? '<i class="fa-solid fa-circle-exclamation text-red-400 text-lg mt-0.5"></i>'
+          : '<i class="fa-solid fa-circle-check text-emerald-400 text-lg mt-0.5"></i>';
+
+        toast.className = `pointer-events-auto border-2 ${accentClass} rounded-2xl p-4 shadow-2xl flex items-start gap-3 transition-all duration-300`;
+        toast.innerHTML = `
+          ${iconHtml}
+          <div class="flex-1 min-w-0">
+            <div class="font-display font-bold text-sm text-white">${escapeHTML(title)}</div>
+            <div class="text-xs text-slate-200 mt-0.5 leading-relaxed">${escapeHTML(message)}</div>
+          </div>
+        `;
+        container.appendChild(toast);
+        setTimeout(() => {
+          toast.style.opacity = '0';
+          toast.style.transform = 'translateY(8px)';
+          setTimeout(() => toast.remove(), 300);
+        }, 4200);
+      }
+
+      // Utility: Compress & Read Uploaded Image File as Data URL (Keeps localStorage & HTML export fast)
+      function processImageFile(file, maxWidth = 1400, quality = 0.82) {
+        return new Promise((resolve, reject) => {
+          if (!file || !file.type.startsWith('image/')) {
+            reject(new Error('Please select a valid image file.'));
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = function (e) {
+            const img = new Image();
+            img.onload = function () {
+              let width = img.width;
+              let height = img.height;
+              if (width > maxWidth) {
+                height = Math.round((height * maxWidth) / width);
+                width = maxWidth;
+              }
+              const canvas = document.createElement('canvas');
+              canvas.width = width;
+              canvas.height = height;
+              const ctx = canvas.getContext('2d');
+              ctx.drawImage(img, 0, 0, width, height);
+              resolve(canvas.toDataURL('image/jpeg', quality));
+            };
+            img.onerror = () => reject(new Error('Could not process image.'));
+            img.src = e.target.result;
+          };
+          reader.onerror = () => reject(new Error('Could not read file.'));
+          reader.readAsDataURL(file);
+        });
+      }
+
+      // Utility: Trigger Browser File Download for Any Image URL / Data URL
+      function triggerImageDownload(dataUrl, filename) {
+        const link = document.createElement('a');
+        link.href = dataUrl;
+        link.download = filename || 'NWO_Super_Judo_Camp_Photo.jpg';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      }
+
+      // Generate High-Resolution Illustrated Poster Data URLs for Default Gallery Cards (So Users Can Download Them Too!)
+      function generateIllustratedPosterDataUrl(theme) {
+        const canvas = document.createElement('canvas');
+        canvas.width = 1200;
+        canvas.height = 750;
+        const ctx = canvas.getContext('2d');
+
+        if (theme === 'sunset-lake') {
+          const sky = ctx.createLinearGradient(0, 0, 0, 420);
+          sky.addColorStop(0, '#041226');
+          sky.addColorStop(0.55, '#0a3d62');
+          sky.addColorStop(1, '#f59e0b');
+          ctx.fillStyle = sky;
+          ctx.fillRect(0, 0, 1200, 420);
+
+          ctx.fillStyle = '#fef08a';
+          ctx.beginPath();
+          ctx.arc(880, 290, 68, 0, Math.PI * 2);
+          ctx.fill();
+
+          const water = ctx.createLinearGradient(0, 380, 0, 750);
+          water.addColorStop(0, '#00a8cc');
+          water.addColorStop(0.45, '#0a3d62');
+          water.addColorStop(1, '#041226');
+          ctx.fillStyle = water;
+          ctx.fillRect(0, 380, 1200, 370);
+
+          // Pine shoreline
+          ctx.fillStyle = '#052e22';
+          for (let x = 0; x < 1220; x += 48) {
+            const h = 65 + ((x * 17) % 45);
+            ctx.beginPath();
+            ctx.moveTo(x, 385);
+            ctx.lineTo(x + 24, 385 - h);
+            ctx.lineTo(x + 48, 385);
+            ctx.closePath();
+            ctx.fill();
+          }
+
+          // Sun reflection
+          ctx.strokeStyle = 'rgba(254, 240, 138, 0.65)';
+          ctx.lineWidth = 4;
+          for (let y = 405; y < 560; y += 22) {
+            const w = 160 - (y - 405) * 0.75;
+            ctx.beginPath();
+            ctx.moveTo(880 - w, y);
+            ctx.lineTo(880 + w, y);
+            ctx.stroke();
+          }
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '900 44px Montserrat, sans-serif';
+          ctx.fillText('INDIAN LAKE LODGE • VERMILION BAY', 64, 650);
+          ctx.fillStyle = '#fcd34d';
+          ctx.font = '700 26px Inter, sans-serif';
+          ctx.fillText('NWO Super Judo Camp • 72 Indian Lake Camp Rd', 64, 692);
+        } else if (theme === 'judo-throw') {
+          const bg = ctx.createLinearGradient(0, 0, 1200, 750);
+          bg.addColorStop(0, '#071e3d');
+          bg.addColorStop(0.55, '#0b6e4f');
+          bg.addColorStop(1, '#b45309');
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, 1200, 750);
+
+          // Tatami circle
+          ctx.fillStyle = 'rgba(220, 38, 38, 0.45)';
+          ctx.beginPath();
+          ctx.ellipse(600, 520, 420, 75, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#fbbf24';
+          ctx.lineWidth = 5;
+          ctx.stroke();
+
+          // Kanji Watermark
+          ctx.fillStyle = 'rgba(255,255,255,0.14)';
+          ctx.font = '900 260px sans-serif';
+          ctx.fillText('柔道', 470, 360);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '900 48px Montserrat, sans-serif';
+          ctx.fillText('LAKESIDE TATAMI TRAINING', 64, 645);
+          ctx.fillStyle = '#6ee7b7';
+          ctx.font = '700 26px Inter, sans-serif';
+          ctx.fillText('Special Guest Sensei Ryuuki Ookubo (3rd Dan, Japan) + 10+ Senseis', 64, 690);
+        } else {
+          const bg = ctx.createLinearGradient(0, 0, 1200, 750);
+          bg.addColorStop(0, '#041226');
+          bg.addColorStop(0.5, '#0e5a8a');
+          bg.addColorStop(1, '#0b4635');
+          ctx.fillStyle = bg;
+          ctx.fillRect(0, 0, 1200, 750);
+
+          // Belt Stripes
+          const colors = ['#facc15', '#f97316', '#16a34a', '#2563eb', '#78350f', '#0f172a'];
+          colors.forEach((c, idx) => {
+            ctx.fillStyle = c;
+            ctx.fillRect(64 + idx * 178, 120, 165, 22);
+          });
+
+          ctx.fillStyle = '#fcd34d';
+          ctx.font = '800 28px Inter, sans-serif';
+          ctx.fillText('YELLOW BELT (5TH KYU) MINIMUM • ALL-INCLUSIVE $300 CAD', 64, 220);
+
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '900 54px Montserrat, sans-serif';
+          ctx.fillText('NWO SUPER JUDO CAMP', 64, 300);
+
+          ctx.fillStyle = '#bae6fd';
+          ctx.font = '700 30px Inter, sans-serif';
+          ctx.fillText('August 16–20, 2027 (Early Arrival August 15)', 64, 365);
+          ctx.fillText('3 Meals Daily • 24/7 Fruit & Snacks • Cabins w/ Showers & Screened Porch', 64, 415);
+        }
+
+        return canvas.toDataURL('image/png');
+      }
+
+      // Load & Save Settings
+      function loadCampSettings() {
+        try {
+          const raw = localStorage.getItem(SETTINGS_STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === 'object') {
+              campSettings = { ...DEFAULT_CAMP_SETTINGS, ...parsed };
+            }
+          }
+        } catch (err) {
+          console.error('Could not load camp settings:', err);
+        }
+      }
+
+      function saveCampSettings() {
+        try {
+          localStorage.setItem(SETTINGS_STORAGE_KEY, JSON.stringify(campSettings));
+        } catch (err) {
+          showToast('Storage Notice', 'Photo is displayed live. Use "Download Updated HTML File" to save permanently.', 'info');
+        }
+      }
+
+      // Load & Save Custom Gallery Photos
+      function loadGalleryPhotos() {
+        try {
+          const raw = localStorage.getItem(GALLERY_STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) {
+              customGalleryPhotos = parsed;
+            }
+          }
+        } catch (err) {
+          console.error('Could not load gallery photos:', err);
+        }
+      }
+
+      function saveGalleryPhotos() {
+        try {
+          localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(customGalleryPhotos));
+        } catch (err) {
+          showToast('Storage Limit Notice', 'Large images stay live in this session. Click "Download Updated HTML File" to save all photos!', 'info');
+        }
+      }
+
+      // Apply Settings & Custom Background / Guest Photos to DOM
+      function applyCampSettingsToDOM() {
+        document.title = `${campSettings.campTitle} | ${campSettings.campDates} | Vermilion Bay, ON`;
+
+        document.querySelectorAll('[data-camp]').forEach(el => {
+          const key = el.getAttribute('data-camp');
+          if (campSettings[key] !== undefined) {
+            el.textContent = campSettings[key];
+          }
+        });
+
+        const digitsOnlyPhone = campSettings.directorPhone.replace(/[^\d+]/g, '');
+        document.querySelectorAll('[data-camp-href]').forEach(el => {
+          const type = el.getAttribute('data-camp-href');
+          if (type === 'directorTel') el.setAttribute('href', `tel:${digitsOnlyPhone}`);
+          else if (type === 'directorSms') el.setAttribute('href', `sms:${digitsOnlyPhone}`);
+          else if (type === 'directorMailto') el.setAttribute('href', `mailto:${campSettings.directorEmail}`);
+        });
+
+        // Custom Hero Background Photo vs Default Vibrant SVG Artwork
+        const heroBgLayer = document.getElementById('custom-hero-bg-layer');
+        const heroBgOverlay = document.getElementById('custom-hero-bg-overlay');
+        const defaultHeroArt = document.getElementById('default-hero-artwork');
+        const downloadHeroBtn = document.getElementById('download-hero-bg-btn');
+        const resetHeroBtn = document.getElementById('reset-hero-bg-btn');
+
+        if (campSettings.heroBgDataUrl) {
+          heroBgLayer.style.backgroundImage = `url("${campSettings.heroBgDataUrl}")`;
+          heroBgLayer.classList.remove('hidden');
+          heroBgOverlay.classList.remove('hidden');
+          defaultHeroArt.classList.add('opacity-20');
+          downloadHeroBtn.classList.remove('hidden');
+          resetHeroBtn.classList.remove('hidden');
+        } else {
+          heroBgLayer.style.backgroundImage = '';
+          heroBgLayer.classList.add('hidden');
+          heroBgOverlay.classList.add('hidden');
+          defaultHeroArt.classList.remove('opacity-20');
+          downloadHeroBtn.classList.add('hidden');
+          resetHeroBtn.classList.add('hidden');
+        }
+
+        // Custom Special Guest Photo vs Default Crest
+        const heroGuestImg = document.getElementById('hero-guest-img');
+        const heroGuestCrest = document.getElementById('hero-guest-crest');
+        const sectionGuestImg = document.getElementById('section-guest-img');
+
+        if (campSettings.guestPhotoDataUrl) {
+          heroGuestImg.src = campSettings.guestPhotoDataUrl;
+          heroGuestImg.classList.remove('hidden');
+          heroGuestCrest.classList.add('hidden');
+          sectionGuestImg.src = campSettings.guestPhotoDataUrl;
+          sectionGuestImg.classList.remove('hidden');
+        } else {
+          heroGuestImg.classList.add('hidden');
+          heroGuestCrest.classList.remove('hidden');
+          sectionGuestImg.classList.add('hidden');
+        }
+      }
+
+      // Render Camp Photo Gallery (Default Illustrated Cards + User Uploaded Photos)
+      function renderPhotoGallery() {
+        const grid = document.getElementById('photo-gallery-grid');
+        if (!grid) return;
+
+        const builtInCards = [
+          {
+            id: 'builtin-1',
+            title: 'Indian Lake Golden Sunset & Shoreline',
+            caption: 'Indian Lake Lodge • 72 Indian Lake Camp Rd, Vermilion Bay, ON',
+            theme: 'sunset-lake',
+            isCustom: false
+          },
+          {
+            id: 'builtin-2',
+            title: 'Lakeside Tatami & Technical Clinics',
+            caption: `Special Guest Sensei ${campSettings.guestName} (${campSettings.guestRankShort}) + ${campSettings.senseiCount}`,
+            theme: 'judo-throw',
+            isCustom: false
+          },
+          {
+            id: 'builtin-3',
+            title: `${campSettings.campTitle} Official Poster`,
+            caption: `${campSettings.campDates} • ${campSettings.feeFull} All-Inclusive`,
+            theme: 'camp-poster',
+            isCustom: false
+          }
+        ];
+
+        const allItems = [
+          ...customGalleryPhotos.map(p => ({ ...p, isCustom: true })),
+          ...builtInCards
+        ];
+
+        grid.innerHTML = allItems.map(item => {
+          const imgSrc = item.isCustom ? item.dataUrl : generateIllustratedPosterDataUrl(item.theme);
+          return `
+            <div class="group bg-lake-900/90 border-2 border-white/15 hover:border-sunset-400/70 rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between transition-all">
+              <div class="relative aspect-[16/10] bg-lake-950 overflow-hidden">
+                <img src="${imgSrc}" alt="${escapeHTML(item.title)}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div class="absolute top-3 left-3">
+                  <span class="${item.isCustom ? 'bg-emerald-600 text-white' : 'bg-lake-950/85 text-sunset-300 border border-sunset-400/40'} text-[11px] font-extrabold px-2.5 py-1 rounded-full">
+                    ${item.isCustom ? 'Uploaded Photo' : 'Camp Artwork'}
+                  </span>
+                </div>
+                <button type="button" data-action="view-photo" data-id="${escapeHTML(item.id)}"
+                  class="absolute top-3 right-3 w-9 h-9 rounded-xl bg-black/65 hover:bg-black/90 text-white flex items-center justify-center transition-colors" title="View Full Size">
+                  <i class="fa-solid fa-expand"></i>
+                </button>
+              </div>
+
+              <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+                <div>
+                  <h3 class="font-display font-bold text-white text-base leading-snug">${escapeHTML(item.title)}</h3>
+                  <p class="text-xs text-slate-300 mt-1">${escapeHTML(item.caption)}</p>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-white/10">
+                  <button type="button" data-action="download-photo" data-id="${escapeHTML(item.id)}"
+                    class="inline-flex items-center gap-1.5 bg-gradient-to-r from-pine-600 to-lake-600 hover:from-pine-500 hover:to-lake-500 text-white text-xs font-extrabold px-3.5 py-2 rounded-xl transition-colors shadow">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Download Picture</span>
+                  </button>
+
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" data-action="set-hero-photo" data-id="${escapeHTML(item.id)}"
+                      class="text-[11px] font-bold bg-white/10 hover:bg-sunset-500 hover:text-lake-950 text-sky-200 px-2.5 py-1.5 rounded-lg transition-colors" title="Use as Hero Background">
+                      Set Hero Bg
+                    </button>
+                    ${item.isCustom ? `
+                      <button type="button" data-action="delete-photo" data-id="${escapeHTML(item.id)}"
+                        class="text-xs font-bold text-red-300 hover:text-red-200 hover:bg-red-500/20 px-2.5 py-1.5 rounded-lg transition-colors" title="Remove Photo">
+                        <i class="fa-solid fa-trash-can"></i>
+                      </button>
+                    ` : ''}
+                  </div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Helper to resolve photo item by ID
+      function getPhotoById(id) {
+        const custom = customGalleryPhotos.find(p => p.id === id);
+        if (custom) {
+          return { title: custom.title, dataUrl: custom.dataUrl };
+        }
+        if (id === 'builtin-1') {
+          return { title: 'Indian_Lake_Sunset_Vermilion_Bay.png', dataUrl: generateIllustratedPosterDataUrl('sunset-lake') };
+        }
+        if (id === 'builtin-2') {
+          return { title: 'NWO_Super_Judo_Camp_Tatami.png', dataUrl: generateIllustratedPosterDataUrl('judo-throw') };
+        }
+        return { title: 'NWO_Super_Judo_Camp_Poster.png', dataUrl: generateIllustratedPosterDataUrl('camp-poster') };
+      }
+
+      // Gallery Click Delegation (Download, View Lightbox, Set Hero Bg, Delete)
+      document.getElementById('photo-gallery-grid').addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+        const photo = getPhotoById(id);
+
+        if (action === 'download-photo') {
+          const safeName = photo.title.replace(/[^a-z0-9_.-]/gi, '_') + (photo.dataUrl.startsWith('data:image/png') ? '.png' : '.jpg');
+          triggerImageDownload(photo.dataUrl, safeName);
+          showToast('Downloading Picture', `Saved "${photo.title}" to your device.`);
+        } else if (action === 'view-photo') {
+          currentLightboxPhoto = photo;
+          document.getElementById('lightbox-title').textContent = photo.title;
+          document.getElementById('lightbox-img').src = photo.dataUrl;
+          document.getElementById('photo-lightbox-modal').classList.remove('hidden');
+        } else if (action === 'set-hero-photo') {
+          campSettings.heroBgDataUrl = photo.dataUrl;
+          saveCampSettings();
+          applyCampSettingsToDOM();
+          showToast('Hero Background Updated!', `"${photo.title}" is now set as the main Hero backdrop.`);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else if (action === 'delete-photo') {
+          customGalleryPhotos = customGalleryPhotos.filter(p => p.id !== id);
+          saveGalleryPhotos();
+          renderPhotoGallery();
+          showToast('Photo Removed', 'Removed picture from gallery.', 'info');
+        }
+      });
+
+      // Lightbox Controls
+      document.getElementById('lightbox-close-btn').addEventListener('click', () => {
+        document.getElementById('photo-lightbox-modal').classList.add('hidden');
+      });
+      document.getElementById('lightbox-download-btn').addEventListener('click', () => {
+        if (!currentLightboxPhoto) return;
+        const safeName = currentLightboxPhoto.title.replace(/[^a-z0-9_.-]/gi, '_') + '.jpg';
+        triggerImageDownload(currentLightboxPhoto.dataUrl, safeName);
+        showToast('Picture Downloaded', `Downloaded "${currentLightboxPhoto.title}".`);
+      });
+
+      // Multiple Photo Upload to Camp Gallery
+      document.getElementById('gallery-photo-upload').addEventListener('change', async function (e) {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+
+        let addedCount = 0;
+        for (const file of files) {
+          try {
+            const dataUrl = await processImageFile(file, 1280, 0.82);
+            const cleanTitle = file.name.replace(/\.[^/.]+$/, '').replace(/[_-]+/g, ' ');
+            customGalleryPhotos.unshift({
+              id: 'photo_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+              title: cleanTitle || 'Camp Photo',
+              caption: `Uploaded ${new Date().toLocaleDateString()} • Click Download Picture to save`,
+              dataUrl
+            });
+            addedCount++;
+          } catch (err) {
+            console.error(err);
+          }
+        }
+        e.target.value = '';
+        if (addedCount > 0) {
+          saveGalleryPhotos();
+          renderPhotoGallery();
+          showToast('Pictures Uploaded!', `Added ${addedCount} picture${addedCount > 1 ? 's' : ''} to the Camp Gallery.`);
+        }
+      });
+
+      // Download All Gallery Pictures
+      document.getElementById('download-all-photos-btn').addEventListener('click', function () {
+        const ids = [
+          ...customGalleryPhotos.map(p => p.id),
+          'builtin-1',
+          'builtin-2',
+          'builtin-3'
+        ];
+        ids.forEach((id, index) => {
+          setTimeout(() => {
+            const photo = getPhotoById(id);
+            const safeName = photo.title.replace(/[^a-z0-9_.-]/gi, '_') + '.jpg';
+            triggerImageDownload(photo.dataUrl, safeName);
+          }, index * 300);
+        });
+        showToast('Downloading All Pictures', `Downloading ${ids.length} camp pictures to your device.`);
+      });
+
+      // Hero Background Upload / Download / Reset Handlers
+      async function handleHeroBgFileUpload(file) {
+        if (!file) return;
+        try {
+          const dataUrl = await processImageFile(file, 1600, 0.84);
+          campSettings.heroBgDataUrl = dataUrl;
+          saveCampSettings();
+          applyCampSettingsToDOM();
+          showToast('Hero Background Updated!', 'Your custom photo is now displayed in the Hero section.');
+        } catch (err) {
+          showToast('Upload Failed', err.message || 'Please select a valid image file.', 'error');
+        }
+      }
+
+      document.getElementById('quick-hero-upload').addEventListener('change', (e) => {
+        handleHeroBgFileUpload(e.target.files[0]);
+        e.target.value = '';
+      });
+      document.getElementById('modal-hero-upload').addEventListener('change', (e) => {
+        handleHeroBgFileUpload(e.target.files[0]);
+        e.target.value = '';
+      });
+      document.getElementById('download-hero-bg-btn').addEventListener('click', () => {
+        if (campSettings.heroBgDataUrl) {
+          triggerImageDownload(campSettings.heroBgDataUrl, 'NWO_Super_Judo_Camp_Hero_Photo.jpg');
+          showToast('Hero Photo Downloaded', 'Saved Hero background photo to your device.');
+        }
+      });
+      function clearHeroBg() {
+        campSettings.heroBgDataUrl = '';
+        saveCampSettings();
+        applyCampSettingsToDOM();
+        showToast('Default Artwork Restored', 'Showing Indian Lake golden sunset & judokas artwork.', 'info');
+      }
+      document.getElementById('reset-hero-bg-btn').addEventListener('click', clearHeroBg);
+      document.getElementById('modal-hero-clear').addEventListener('click', clearHeroBg);
+
+      // Special Guest Photo Upload / Clear Handlers
+      async function handleGuestPhotoUpload(file) {
+        if (!file) return;
+        try {
+          const dataUrl = await processImageFile(file, 800, 0.85);
+          campSettings.guestPhotoDataUrl = dataUrl;
+          saveCampSettings();
+          applyCampSettingsToDOM();
+          showToast('Special Guest Photo Updated!', 'Guest portrait is now live on the website.');
+        } catch (err) {
+          showToast('Upload Failed', err.message || 'Please select a valid image file.', 'error');
+        }
+      }
+
+      document.getElementById('guest-photo-upload-inline').addEventListener('change', (e) => {
+        handleGuestPhotoUpload(e.target.files[0]);
+        e.target.value = '';
+      });
+      document.getElementById('modal-guest-upload').addEventListener('change', (e) => {
+        handleGuestPhotoUpload(e.target.files[0]);
+        e.target.value = '';
+      });
+      document.getElementById('modal-guest-clear').addEventListener('click', () => {
+        campSettings.guestPhotoDataUrl = '';
+        saveCampSettings();
+        applyCampSettingsToDOM();
+        showToast('Guest Crest Restored', 'Restored default Japan 3rd Dan emblem.', 'info');
+      });
+
+      // Roster Persistence (Starts Completely Empty - ZERO Fake Names)
+      function loadRoster() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed)) roster = parsed;
+          }
+        } catch (err) {
+          console.error('Could not load roster:', err);
+          roster = [];
+        }
+      }
+
+      function saveRoster() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(roster));
+        } catch (err) {
+          console.error('Could not save roster:', err);
+        }
+      }
+
+      // Belt Rank Badge Styling Helper
+      function getBeltBadgeStyle(beltRank) {
+        const b = (beltRank || '').toLowerCase();
+        if (b.includes('yellow')) return 'bg-yellow-300 text-yellow-950 border-yellow-500';
+        if (b.includes('orange')) return 'bg-orange-400 text-orange-950 border-orange-600';
+        if (b.includes('green')) return 'bg-emerald-600 text-white border-emerald-800';
+        if (b.includes('blue')) return 'bg-blue-600 text-white border-blue-800';
+        if (b.includes('brown')) return 'bg-amber-800 text-white border-amber-950';
+        return 'bg-slate-900 text-white border-black';
+      }
+
+      // Render Live Roster
+      function renderRoster() {
+        const searchTerm = (document.getElementById('roster-search')?.value || '').trim().toLowerCase();
+        const statusFilter = document.getElementById('roster-filter-status')?.value || 'ALL';
+
+        const totalCount = roster.length;
+        const paidCount = roster.filter(c => c.paymentStatus === 'Paid').length;
+        const unpaidCount = totalCount - paidCount;
+
+        document.getElementById('stat-total').textContent = totalCount;
+        document.getElementById('stat-paid').textContent = paidCount;
+        document.getElementById('stat-unpaid').textContent = unpaidCount;
+        document.getElementById('nav-roster-badge').textContent = totalCount;
+        document.getElementById('mobile-roster-badge').textContent = totalCount;
+
+        const emptyState = document.getElementById('roster-empty-state');
+        const listContainer = document.getElementById('roster-list-container');
+
+        if (totalCount === 0) {
+          emptyState.classList.remove('hidden');
+          listContainer.classList.add('hidden');
+          listContainer.innerHTML = '';
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+        listContainer.classList.remove('hidden');
+
+        const filtered = roster.filter(camper => {
+          const matchesStatus = statusFilter === 'ALL' || camper.paymentStatus === statusFilter;
+          const matchesSearch = !searchTerm ||
+            camper.fullName.toLowerCase().includes(searchTerm) ||
+            camper.beltRank.toLowerCase().includes(searchTerm) ||
+            camper.homeAddress.toLowerCase().includes(searchTerm) ||
+            camper.email.toLowerCase().includes(searchTerm);
+          return matchesStatus && matchesSearch;
+        });
+
+        if (filtered.length === 0) {
+          listContainer.innerHTML = `
+            <div class="p-10 text-center text-sm text-slate-500">
+              No registered campers match your current search or payment filter.
+            </div>
+          `;
+          return;
+        }
+
+        listContainer.innerHTML = filtered.map((camper, idx) => {
+          const isPaid = camper.paymentStatus === 'Paid';
+          const badgeHtml = isPaid
+            ? `<span class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 border-2 border-emerald-400 text-xs font-extrabold px-3 py-1 rounded-full">
+                 <i class="fa-solid fa-circle-check"></i> PAID (${escapeHTML(campSettings.feeShort)})
+               </span>`
+            : `<span class="inline-flex items-center gap-1.5 bg-amber-100 text-amber-900 border-2 border-amber-400 text-xs font-extrabold px-3 py-1 rounded-full">
+                 <i class="fa-solid fa-clock"></i> UNPAID
+               </span>`;
+
+          const beltStyle = getBeltBadgeStyle(camper.beltRank);
+
+          return `
+            <div class="p-5 sm:p-6 hover:bg-sky-50/40 transition-colors">
+              <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div class="space-y-2 flex-1">
+                  <div class="flex flex-wrap items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-xl bg-lake-900 text-sunset-300 text-xs font-black flex items-center justify-center">
+                      ${idx + 1}
+                    </span>
+                    <h4 class="font-display text-lg font-black text-lake-950">${escapeHTML(camper.fullName)}</h4>
+                    <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-lg border ${beltStyle}">
+                      ${escapeHTML(camper.beltRank)}
+                    </span>
+                    ${badgeHtml}
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1.5 text-xs sm:text-sm text-slate-600 pt-1">
+                    <div>
+                      <span class="font-bold text-slate-800"><i class="fa-regular fa-envelope text-lake-600 mr-1.5"></i>Email:</span>
+                      <span>${escapeHTML(camper.email)}</span>
+                    </div>
+                    <div>
+                      <span class="font-bold text-slate-800"><i class="fa-solid fa-house text-pine-600 mr-1.5"></i>Address:</span>
+                      <span>${escapeHTML(camper.homeAddress)}</span>
+                    </div>
+                    <div>
+                      <span class="font-bold text-slate-800"><i class="fa-solid fa-notes-medical text-dojo-600 mr-1.5"></i>Medical / Allergies:</span>
+                      <span class="${camper.medical.toLowerCase() !== 'none' ? 'text-dojo-700 font-bold' : ''}">${escapeHTML(camper.medical)}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Organizer Actions -->
+                <div class="flex flex-wrap items-center gap-2 shrink-0 pt-2 lg:pt-0 border-t lg:border-t-0 border-slate-100">
+                  <button type="button" data-roster-action="toggle-payment" data-id="${escapeHTML(camper.id)}"
+                    class="px-3.5 py-2 rounded-xl text-xs font-extrabold border-2 transition-colors ${
+                      isPaid
+                        ? 'border-amber-400 bg-amber-50 hover:bg-amber-100 text-amber-900'
+                        : 'border-emerald-500 bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm'
+                    }">
+                    ${isPaid ? 'Mark as Unpaid' : 'Mark as Paid'}
+                  </button>
+                  <button type="button" data-roster-action="delete" data-id="${escapeHTML(camper.id)}"
+                    class="p-2 rounded-xl text-slate-400 hover:text-dojo-600 hover:bg-red-50 transition-colors" title="Remove Registrant">
+                    <i class="fa-solid fa-trash-can"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // Registration Form Submission
+      const regForm = document.getElementById('registration-form');
+      regForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const errorBox = document.getElementById('form-error-box');
+        const errorText = document.getElementById('form-error-text');
+
+        const fullName = document.getElementById('reg-name').value.trim();
+        const beltRank = document.getElementById('reg-belt').value;
+        const email = document.getElementById('reg-email').value.trim();
+        const homeAddress = document.getElementById('reg-address').value.trim();
+        const medical = document.getElementById('reg-medical').value.trim();
+        const paymentChoice = document.querySelector('input[name="paymentChoice"]:checked')?.value || 'Unpaid';
+
+        if (!fullName || !beltRank || !email || !homeAddress || !medical) {
+          errorText.textContent = 'Please complete all required fields (Name, Yellow Belt+ Rank, Email, Home Address, and Medical/Allergies).';
+          errorBox.classList.remove('hidden');
+          return;
+        }
+        errorBox.classList.add('hidden');
+
+        const newRegistrant = {
+          id: 'camper_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7),
+          fullName,
+          beltRank,
+          email,
+          homeAddress,
+          medical,
+          paymentStatus: paymentChoice,
+          registeredAt: new Date().toISOString()
+        };
+
+        roster.unshift(newRegistrant);
+        saveRoster();
+        renderRoster();
+        regForm.reset();
+        updatePaymentRadioVisuals();
+
+        showToast(
+          'Registration Complete!',
+          `${fullName} (${beltRank}) added to the Camp Roster as ${paymentChoice}.`
+        );
+
+        document.getElementById('roster-section').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Quick "None" button for Medical Concerns & Allergies
+      document.getElementById('fill-none-medical').addEventListener('click', function () {
+        document.getElementById('reg-medical').value = 'None';
+      });
+
+      // Highlight Selected Payment Radio Card
+      function updatePaymentRadioVisuals() {
+        const selected = document.querySelector('input[name="paymentChoice"]:checked')?.value;
+        const payNowLabel = document.getElementById('label-pay-now');
+        const payLaterLabel = document.getElementById('label-pay-later');
+        if (selected === 'Paid') {
+          payNowLabel.classList.add('border-lake-600', 'bg-sky-50/80');
+          payNowLabel.classList.remove('border-slate-200');
+          payLaterLabel.classList.remove('border-lake-600', 'bg-sky-50/80');
+          payLaterLabel.classList.add('border-slate-200');
+        } else {
+          payLaterLabel.classList.add('border-lake-600', 'bg-sky-50/80');
+          payLaterLabel.classList.remove('border-slate-200');
+          payNowLabel.classList.remove('border-lake-600', 'bg-sky-50/80');
+          payNowLabel.classList.add('border-slate-200');
+        }
+      }
+      document.querySelectorAll('input[name="paymentChoice"]').forEach(radio => {
+        radio.addEventListener('change', updatePaymentRadioVisuals);
+      });
+
+      // Copy e-Transfer Email Address
+      document.getElementById('copy-email-btn').addEventListener('click', function () {
+        const emailText = campSettings.etransferEmail || 'nwojudosupercamp@gmail.com';
+        const tempInput = document.createElement('textarea');
+        tempInput.value = emailText;
+        tempInput.style.position = 'fixed';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+          document.execCommand('copy');
+          showToast('e-Transfer Email Copied!', `${emailText} copied to your clipboard.`);
+        } catch (err) {
+          showToast('e-Transfer Address', `Send ${campSettings.feeShort} e-Transfer to: ${emailText}`, 'info');
+        }
+        document.body.removeChild(tempInput);
+      });
+
+      // Roster Actions (Toggle Paid/Unpaid & Delete Confirmation)
+      document.getElementById('roster-list-container').addEventListener('click', function (e) {
+        const btn = e.target.closest('[data-roster-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-roster-action');
+        const id = btn.getAttribute('data-id');
+        const camper = roster.find(c => c.id === id);
+        if (!camper) return;
+
+        if (action === 'toggle-payment') {
+          camper.paymentStatus = camper.paymentStatus === 'Paid' ? 'Unpaid' : 'Paid';
+          saveRoster();
+          renderRoster();
+          showToast('Payment Status Updated', `${camper.fullName} is now marked as ${camper.paymentStatus}.`, 'info');
+        } else if (action === 'delete') {
+          pendingDeleteId = id;
+          document.getElementById('delete-camper-name').textContent = camper.fullName;
+          document.getElementById('delete-confirm-modal').classList.remove('hidden');
+        }
+      });
+
+      document.getElementById('cancel-delete-btn').addEventListener('click', () => {
+        pendingDeleteId = null;
+        document.getElementById('delete-confirm-modal').classList.add('hidden');
+      });
+
+      document.getElementById('confirm-delete-btn').addEventListener('click', () => {
+        if (pendingDeleteId) {
+          roster = roster.filter(c => c.id !== pendingDeleteId);
+          saveRoster();
+          renderRoster();
+          showToast('Camper Removed', 'Registrant removed from the roster.', 'info');
+        }
+        pendingDeleteId = null;
+        document.getElementById('delete-confirm-modal').classList.add('hidden');
+      });
+
+      // Roster Search & Status Filter
+      document.getElementById('roster-search').addEventListener('input', renderRoster);
+      document.getElementById('roster-filter-status').addEventListener('change', renderRoster);
+
+      // Export Roster CSV
+      document.getElementById('export-csv-btn').addEventListener('click', function () {
+        if (roster.length === 0) {
+          showToast('Roster Empty', 'Register at least one camper before exporting CSV.', 'info');
+          return;
+        }
+        const headers = ['Full Name', 'Belt Rank', 'Email Address', 'Home Address', 'Medical Concerns & Allergies', 'Payment Status', 'Registered Date'];
+        const rows = roster.map(c => [
+          c.fullName,
+          c.beltRank,
+          c.email,
+          c.homeAddress,
+          c.medical,
+          c.paymentStatus,
+          new Date(c.registeredAt).toLocaleDateString()
+        ].map(val => `"${String(val || '').replace(/"/g, '""')}"`).join(','));
+
+        const csvContent = [headers.join(','), ...rows].join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `NWO_Super_Judo_Camp_Roster_${campSettings.copyrightYear || '2027'}.csv`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        showToast('Roster Exported', 'Downloaded camp roster CSV spreadsheet.');
+      });
+
+      // Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Director Editor Modal Open / Close
+      function openDirectorEditor() {
+        document.getElementById('edit-camp-dates').value = campSettings.campDates;
+        document.getElementById('edit-early-arrival').value = campSettings.earlyArrivalDate;
+        document.getElementById('edit-start-date').value = campSettings.campStartDate;
+        document.getElementById('edit-camp-title').value = campSettings.campTitle;
+        document.getElementById('edit-copyright-year').value = campSettings.copyrightYear;
+        document.getElementById('edit-guest-name').value = campSettings.guestName;
+        document.getElementById('edit-guest-rank-short').value = campSettings.guestRankShort;
+        document.getElementById('edit-guest-rank-full').value = campSettings.guestRankFull;
+        document.getElementById('edit-guest-origin-badge').value = campSettings.guestOriginBadge;
+        document.getElementById('edit-guest-subtitle').value = campSettings.guestSubtitle;
+        document.getElementById('edit-sensei-count').value = campSettings.senseiCount;
+        document.getElementById('edit-guest-bio').value = campSettings.guestBio;
+        document.getElementById('edit-fee-short').value = campSettings.feeShort;
+        document.getElementById('edit-etransfer-email').value = campSettings.etransferEmail;
+        document.getElementById('edit-director-name').value = campSettings.directorName;
+        document.getElementById('edit-director-phone').value = campSettings.directorPhone;
+        document.getElementById('edit-director-email').value = campSettings.directorEmail;
+
+        document.getElementById('director-editor-modal').classList.remove('hidden');
+      }
+
+      function closeDirectorEditor() {
+        document.getElementById('director-editor-modal').classList.add('hidden');
+      }
+
+      document.getElementById('open-director-editor-btn').addEventListener('click', openDirectorEditor);
+      document.getElementById('mobile-quick-edit-btn').addEventListener('click', openDirectorEditor);
+      document.getElementById('mobile-open-director-editor-btn').addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        openDirectorEditor();
+      });
+      document.getElementById('footer-open-director-editor-btn').addEventListener('click', openDirectorEditor);
+      document.getElementById('close-director-editor-btn').addEventListener('click', closeDirectorEditor);
+
+      document.getElementById('director-editor-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const feeShortVal = document.getElementById('edit-fee-short').value.trim() || '$300';
+        const originBadgeVal = document.getElementById('edit-guest-origin-badge').value.trim() || 'JAPAN';
+        const guestRankShortVal = document.getElementById('edit-guest-rank-short').value.trim() || '3rd Dan';
+        const guestNameVal = document.getElementById('edit-guest-name').value.trim() || 'Ryuuki Ookubo';
+        const senseiCountVal = document.getElementById('edit-sensei-count').value.trim() || '10+ Senseis';
+
+        campSettings = {
+          ...campSettings,
+          campDates: document.getElementById('edit-camp-dates').value.trim() || DEFAULT_CAMP_SETTINGS.campDates,
+          earlyArrivalDate: document.getElementById('edit-early-arrival').value.trim() || DEFAULT_CAMP_SETTINGS.earlyArrivalDate,
+          campStartDate: document.getElementById('edit-start-date').value.trim() || DEFAULT_CAMP_SETTINGS.campStartDate,
+          campTitle: document.getElementById('edit-camp-title').value.trim() || DEFAULT_CAMP_SETTINGS.campTitle,
+          copyrightYear: document.getElementById('edit-copyright-year').value.trim() || DEFAULT_CAMP_SETTINGS.copyrightYear,
+          guestName: guestNameVal,
+          guestRankShort: guestRankShortVal,
+          guestRankFull: document.getElementById('edit-guest-rank-full').value.trim() || DEFAULT_CAMP_SETTINGS.guestRankFull,
+          guestOriginBadge: originBadgeVal,
+          guestOriginTag: `Featured Guest • ${originBadgeVal}`,
+          guestSubtitle: document.getElementById('edit-guest-subtitle').value.trim() || `${guestRankShortVal} • ${originBadgeVal}`,
+          guestRoleLine: `${guestRankShortVal} Black Belt • ${originBadgeVal}`,
+          guestHeroSummary: `Train directly under Sensei ${guestNameVal}, alongside ${senseiCountVal} bringing diverse competitive and technical judo expertise to the tatami.`,
+          guestBio: document.getElementById('edit-guest-bio').value.trim() || DEFAULT_CAMP_SETTINGS.guestBio,
+          senseiCount: senseiCountVal,
+          feeShort: feeShortVal,
+          feeFull: `${feeShortVal} CAD`,
+          etransferEmail: document.getElementById('edit-etransfer-email').value.trim() || DEFAULT_CAMP_SETTINGS.etransferEmail,
+          directorName: document.getElementById('edit-director-name').value.trim() || DEFAULT_CAMP_SETTINGS.directorName,
+          directorPhone: document.getElementById('edit-director-phone').value.trim() || DEFAULT_CAMP_SETTINGS.directorPhone,
+          directorEmail: document.getElementById('edit-director-email').value.trim() || DEFAULT_CAMP_SETTINGS.directorEmail
+        };
+
+        saveCampSettings();
+        applyCampSettingsToDOM();
+        renderPhotoGallery();
+        renderRoster();
+        closeDirectorEditor();
+        showToast('Camp Details Updated!', 'Your updated dates, special guest, and camp info are now live.');
+      });
+
+      document.getElementById('reset-camp-settings-btn').addEventListener('click', function () {
+        campSettings = { ...DEFAULT_CAMP_SETTINGS };
+        saveCampSettings();
+        applyCampSettingsToDOM();
+        renderPhotoGallery();
+        renderRoster();
+        openDirectorEditor();
+        showToast('Reset Complete', 'Camp details restored to original defaults.', 'info');
+      });
+
+      // Download Updated Standalone HTML File (Bakes in Current Settings & Photos)
+      document.getElementById('download-updated-html-btn').addEventListener('click', function () {
+        closeDirectorEditor();
+        const docClone = document.documentElement.cloneNode(true);
+        const modalInClone = docClone.querySelector('#director-editor-modal');
+        if (modalInClone) modalInClone.classList.add('hidden');
+        const lightboxInClone = docClone.querySelector('#photo-lightbox-modal');
+        if (lightboxInClone) lightboxInClone.classList.add('hidden');
+
+        const htmlString = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = `NWO_Super_Judo_Camp_${campSettings.copyrightYear || 'Updated'}.html`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+        showToast('Website HTML Downloaded', 'Saved a standalone copy with your updated dates, guest, and photos.');
+      });
+
+      // Initialize on Load
+      loadCampSettings();
+      loadGalleryPhotos();
+      applyCampSettingsToDOM();
+      renderPhotoGallery();
+      loadRoster();
+      renderRoster();
+    })();
+  </script>
+</body>
+</html>
